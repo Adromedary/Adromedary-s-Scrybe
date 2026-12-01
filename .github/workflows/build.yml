@@ -21,6 +21,9 @@ jobs:
           python-version: "3.12"
       - run: python tests/test_parser.py
       - run: python tests/test_retry.py
+      - run: python tests/test_printing.py
+      - run: python tests/test_filters.py
+      - run: python tests/test_decks.py
 
   build-windows:
     needs: test
@@ -30,8 +33,10 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+      - name: Windows printing self-test
+        run: python tests/test_windows.py
       - run: python -m pip install --upgrade pyinstaller
-      - run: python -m PyInstaller --noconfirm --clean --onefile --windowed --name Scrybe --icon scrybe.ico --version-file version_info.txt scrybe.py
+      - run: python -m PyInstaller --noconfirm --clean --onefile --windowed --name Scrybe --icon scrybe.ico --version-file version_info.txt --add-data "decks;decks" scrybe.py
       - uses: actions/upload-artifact@v4
         with:
           name: Scrybe-windows
@@ -41,3 +46,24 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: gh release upload "${{ github.event.release.tag_name }}" dist/Scrybe.exe --clobber
+
+  build-linux:
+    needs: test
+    runs-on: ubuntu-22.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python -m pip install --upgrade pyinstaller
+      - run: python -m PyInstaller --noconfirm --clean --onefile --windowed --name Scrybe --add-data "decks:decks" scrybe.py
+      - run: mv dist/Scrybe dist/Scrybe-linux && chmod +x dist/Scrybe-linux
+      - uses: actions/upload-artifact@v4
+        with:
+          name: Scrybe-linux
+          path: dist/Scrybe-linux
+      - name: Attach Scrybe-linux to the release
+        if: github.event_name == 'release'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh release upload "${{ github.event.release.tag_name }}" dist/Scrybe-linux --clobber

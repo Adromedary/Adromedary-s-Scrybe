@@ -1,0 +1,87 @@
+// Flavor: Meren was a shaman of the Nel Toth clan who learned to hear the dead and call them home. On her watch, nothing in the graveyard ever rests for long, and every fallen friend is just waiting for its turn to come back.
+// Playstyle: Creatures die on purpose here: you sacrifice them for value, earn experience, and let Meren pull them back at the end of your turn. Each loop brings back a creature with a good enters effect, so the deck grinds the table down slowly. Drain pieces turn all that dying into a win.
+
+1 Yavimaya Elder
+1 Dawntreader Elk
+1 Farhaven Elf
+1 Llanowar Visionary (M21)
+1 Fertilid
+1 Springbloom Druid
+1 Carrion Feeder (FDC)
+1 Buried Alive
+1 Viscera Seer (SOC)
+1 Woe Strider
+1 Spawning Pit
+1 Evolutionary Leap
+1 Yahenni, Undying Partisan
+1 High Market (SOC)
+1 Stitcher's Supplier
+1 Satyr Wayfinder
+1 Mire Triton
+1 Spore Frog (BLC)
+1 Golgari Thug
+1 Grisly Salvage
+1 Mulch
+1 Splinterfright
+1 Nekrataal
+1 Bone Shredder
+1 Gray Merchant of Asphodel (DSC)
+1 Caustic Caterpillar
+1 Wickerbough Elder
+1 Ravenous Chupacabra (MKC)
+1 Masked Vandal
+1 Syr Konrad, the Grim (DSC)
+1 Gravedigger
+1 Golgari Findbroker
+1 Grim Haruspex (CLB)
+1 Pawn of Ulamog (SOC)
+1 Moldgraf Monstrosity
+1 Doomed Necromancer
+1 Blood Artist (SOC)
+1 Stinkweed Imp
+1 Skullwinder
+1 Woodland Bellower
+1 Harvester of Souls
+1 Fleshbag Marauder (FDC)
+1 Golgari Grave-Troll
+1 Thragtusk
+1 Vengevine
+1 Moldervine Reclamation
+1 Fecundity
+1 Eternal Witness (M3C)
+1 Putrefy (ECC)
+1 Golgari Charm
+1 Pernicious Deed
+1 Lord of Extinction
+1 Zulaport Cutthroat (BLC)
+1 Plaguecrafter (BLC)
+1 Varolz, the Scar-Striped
+1 Spider Spawning
+1 Dread Return
+1 Polukranos, World Eater
+1 Liliana, the Last Hope
+1 Braids, Arisen Nightmare (EOC)
+1 Eternal Scourge
+1 Sylvan Safekeeper
+1 Scavenging Ooze
+1 Sakura-Tribe Elder (SOC)
+1 Overgrown Tomb (TRK) 494
+1 Woodland Cemetery (SOC)
+1 Llanowar Wastes (SOC)
+1 Twilight Mire
+1 Hissing Quagmire
+1 Golgari Rot Farm
+1 Jungle Hollow
+1 Necroblossom Snarl
+1 Deathcap Glade
+1 Undergrowth Stadium (CMM)
+1 Grim Backwoods
+1 Castle Garenbrig
+1 Underdark Rift
+1 Phyrexian Tower (JMP)
+1 Tainted Wood (DSC)
+12 Forest (GK1) 76
+9 Swamp (GK1) 75
+
+// Commander
+1 Meren of Clan Nel Toth

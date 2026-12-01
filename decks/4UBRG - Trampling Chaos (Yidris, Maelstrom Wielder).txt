@@ -1,0 +1,90 @@
+// Flavor: Yidris was an ogre who walked into the Maelstrom of Alara and came out as something else, wrapped in Nicol Bolas's chaos. Wherever he crashes through, spells start spilling out of nowhere.
+// Playstyle: Get Yidris or another trampler to connect, and every spell you cast from your hand afterward cascades into a free one. Cheap creatures hold the line, mana dorks get you there early, and evasion makes sure the hit lands. Big spells turn into two, and the chaos snowballs from there.
+
+1 Maelstrom Wanderer
+1 Bloodbraid Challenger
+1 Farseek (FIC)
+1 Shardless Agent
+1 Violent Outburst
+1 Ignoble Hierarch (M3C)
+1 Deny Reality
+1 Birds of Paradise (LTC)
+1 Throes of Chaos
+1 Etherium-Horn Sorcerer
+1 Annoyed Altisaur
+1 Sweet-Gum Recluse
+1 Rishkar's Expertise (M3C)
+1 Natural Reclamation
+1 Chaos Warp (C16)
+1 Ice-Fang Coatl
+1 Imoti, Celebrant of Bounty
+1 Quandrix, the Proof
+1 Wild-Magic Sorcerer
+1 Averna, the Chaos Bloom
+1 Thrasios, Triton Hero
+1 Rancor
+1 Aqueous Form (THS)
+1 Lazotep Plating
+1 Alpha Authority
+1 Royal Treatment
+1 Inevitable Betrayal (MH2) 390
+1 Whispersilk Cloak (C16)
+1 Crosis's Charm
+1 Maestros Charm
+1 Riveteers Charm
+1 Grub's Command
+1 Soul Manipulation
+1 Prismari Command (TDC)
+1 Tear Asunder
+1 Casualties of War
+1 Ohran Viper
+1 Sprouting Goblin
+1 Dreamscape Artist
+1 Migratory Greathorn
+1 Rampant Rejuvenator
+1 Elvish Reclaimer
+1 Bloom Tender
+1 Wight of the Reliquary
+1 Sprouting Thrinax
+1 Maelstrom Pulse (FDN)
+1 Glint-Eye Nephilim
+1 Abaddon the Despoiler
+1 Bloodbraid Elf (C16)
+1 Regisaur Alpha
+1 Raging Swordtooth
+1 Palani's Hatcher
+1 Nightveil Sprite
+1 Etali, Primal Storm (BLC)
+1 Aurora Phoenix
+1 Nature's Lore (MKC)
+1 Pyrewood Gearhulk
+1 Wistfulness
+1 Quandrix Command
+1 Enter the God-Eternals
+1 Back for More
+1 Lie in Wait
+1 Hydroid Krasis (MKC)
+1 Kura, the Boundless Sky
+1 Ketria Triome (IKO) 250
+1 Bayou
+1 Commercial District
+1 Turbulent Springs
+1 Turbulent Fen
+1 Turbulent Wilderness
+1 Breeding Pool (GTC)
+1 Stomping Ground (RNA)
+1 Steam Vents (GRN)
+1 Overgrown Tomb (RVR) 407z
+1 Turbulent Wetlands
+1 Turbulent Crater
+1 Watery Grave (GTC)
+1 Blood Crypt (RNA)
+1 Zagoth Triome (IKO) 259
+1 Ziatora's Proving Ground (SNC) 261
+8 Forest (C16) 350
+5 Island (C16) 340
+4 Mountain (C16) 347
+3 Swamp (C16) 344
+
+// Commander
+1 Yidris, Maelstrom Wielder

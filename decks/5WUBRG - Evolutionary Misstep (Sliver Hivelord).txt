@@ -1,0 +1,90 @@
+// Flavor: The Sliver Hivelord is the mind at the center of the hive, the queen that keeps the whole brood alive. Every sliver shares what it has with all the others, and some old strains share a little too much, even with the enemy.
+// Playstyle: Each sliver you cast adds its ability to the whole hive, and the Hivelord makes them all indestructible. Build a swarm that flies, hits first and taps for mana, then overwhelm the table. Exile and sacrifice still answer it, so the hive has to keep growing.
+
+1 Striking Sliver
+1 Gemhide Sliver
+1 Manaweft Sliver
+1 Sentinel Sliver
+1 Muscle Sliver
+1 Predatory Sliver
+1 Venom Sliver
+1 Leeching Sliver
+1 Fury Sliver
+1 Hibernation Sliver
+1 Galerider Sliver
+1 Cloudshredder Sliver
+1 Lavabelly Sliver
+1 Quick Sliver
+1 Acidic Sliver
+1 Blur Sliver
+1 Opaline Sliver
+1 Hatchery Sliver
+1 Necrotic Sliver
+1 Harmonic Sliver
+1 Belligerent Sliver
+1 Horned Sliver
+1 Homing Sliver
+1 Syphon Sliver
+1 Tempered Sliver
+1 Regal Sliver
+1 Lazotep Sliver
+1 Thrumming Hivepool
+1 Root Sliver
+1 Brood Sliver
+1 Synapse Sliver
+1 Thorncaster Sliver
+1 Might Sliver
+1 Taunting Sliver
+1 Constricting Sliver
+1 Sliver Queen
+1 Sliver Gravemother
+1 Herald's Horn (MSC)
+1 Hivestone
+1 Unnatural Selection
+1 Gathering Stone
+1 Patriarch's Bidding
+1 Spiteful Sliver
+1 Far Wanderings
+1 Entish Restoration
+1 Archenemy's Charm
+1 Baleful Mastery
+1 Scour from Existence
+1 Astarion's Thirst
+1 Realmwalker (CMM)
+1 Rite of Oblivion
+1 Dire Tactics
+1 Nameless Inversion
+1 Farseek (TDC)
+1 Sliver Hive
+1 Ancient Ziggurat
+1 Three Tree City (BLB) 339
+1 Survivors' Encampment
+1 Holdout Settlement
+1 Abundant Countryside
+1 Grand Coliseum
+1 Unclaimed Territory (ECC)
+1 Secluded Courtyard (ECC)
+1 Jungle Shrine (FIC)
+1 Volrath's Stronghold
+1 Lancer Sliver
+1 Spinneret Sliver
+1 Essence Sliver
+1 Shifting Sliver
+1 Two-Headed Sliver
+1 Watcher Sliver
+1 Distant Melody (LCC)
+1 Vanquisher's Banner (LCC)
+1 Crypt Sliver
+1 Capricious Sliver
+1 Sandsteppe Citadel (CMM)
+1 Raugrin Triome (IKO) 251
+1 Opulent Palace (TDM)
+1 Frontier Bivouac (ECC)
+5 Forest (M15) 266
+4 Plains (M15) 250
+4 Island (M15) 254
+4 Swamp (M15) 258
+4 Mountain (M15) 262
+
+// Commander
+1 Sliver Hivelord

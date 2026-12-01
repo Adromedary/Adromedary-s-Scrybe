@@ -1,0 +1,91 @@
+// Flavor: Valgavoth is the demon at the heart of Duskmourn, a house that feeds on fear. Every bit of pain the guests suffer makes him stronger, and he never lets anyone leave the party early.
+// Playstyle: Make every opponent lose life, one point at a time, over and over. Valgavoth grows as the table bleeds and gives you cards to keep the pressure going, while punisher effects and damage triggers make each turn hurt. It's a slow squeeze rather than one big swing.
+
+1 Kederekt Parasite
+1 Fate Unraveler
+1 Underworld Dreams
+1 Scrawling Crawler
+1 Razorkin Needlehead
+1 Spiteful Visions
+1 Ankh of Mishra
+1 Zo-Zu the Punisher
+1 Polluted Bonds
+1 Kaervek the Merciless (DSC)
+1 Blood Seeker
+1 Blood Artist (INR)
+1 Painful Quandary
+1 Citadel of Pain (PCY) 86
+1 Hissing Miasma
+1 Massacre Wurm
+1 Black Vise
+1 Torment of Scarabs
+1 Gleeful Arsonist
+1 Shrieking Affliction
+1 Kardur, Doomscourge (DSC)
+1 Screaming Nemesis
+1 Fear of Burning Alive
+1 Mayhem Devil (EOC)
+1 Nightshade Harvester
+1 Prodigal Pyromancer
+1 Ob Nixilis, Captive Kingpin
+1 Bloodchief Ascension
+1 Syr Konrad, the Grim (M3C)
+1 Tainted Remedy
+1 Terminate (TRC)
+1 Dreadbore
+1 Bedevil
+1 Rakdos Charm
+1 Kolaghan's Command
+1 Heartless Act
+1 Blood on the Snow
+1 Extinction Event
+1 Bloodgift Demon
+1 The Lord of Pain
+1 Big Score (MSC)
+1 Undying Malice
+1 Basilisk Collar
+1 Fire Diamond
+1 Charcoal Diamond
+1 Rakdos, Lord of Riots
+1 Immolation Shaman
+1 Roiling Vortex
+1 Viseling
+1 Harsh Mentor
+1 Megrim
+1 Rampaging Ferocidon (DSC)
+1 Hellrider
+1 Persistent Constrictor
+1 Theater of Horrors
+1 Mogis, God of Slaughter
+1 Ruthless Technomancer
+1 Infernal Grasp (SOC)
+1 Raiders' Wake
+1 Bloodtithe Harvester
+1 Blasphemous Act
+1 Vein Ripper
+1 Florian, Voldaren Scion
+1 Grim Lavamancer
+1 Blood Crypt (TRK)
+1 Dragonskull Summit (TRC)
+1 Sulfurous Springs
+1 Rakdos Carnarium
+1 Haunted Ridge
+1 Smoldering Marsh
+1 Canyon Slough
+1 Foreboding Ruins
+1 Luxury Suite (MSC)
+1 Bloodfell Caves
+1 Graven Cairns
+1 Lavaclaw Reaches
+1 Rakdos Guildgate
+1 Spinerock Knoll
+1 Witch's Clinic
+1 Leechridden Swamp
+1 Shivan Gorge
+1 Tainted Peak (DSC)
+1 Blackcleave Cliffs (DSC)
+9 Swamp (GK2) 78
+8 Mountain (GK2) 79
+
+// Commander
+1 Valgavoth, Harrower of Souls

@@ -1,0 +1,89 @@
+// Flavor: Vihaan is a dwarven warlock who sees gold as more than money. He can wake it up and send it after you. His outlaw crew of pirates, rogues and assassins robs everyone blind, and every coin they take comes back as another fighter.
+// Playstyle: Your outlaws attack with haste and steal Treasure at every chance. At combat, Vihaan turns that Treasure into 3/3 assassins. You spend the gold when you need mana and send it in when you don't, and Treasure payoffs make sure it never runs dry.
+
+1 Impulsive Pilferer
+1 Greedy Freebooter
+1 Reckless Lackey
+1 Hoard Robber
+1 Black Market Connections
+1 Charming Scoundrel
+1 Generous Plunderer
+1 Mayhem Devil (DSC)
+1 Treasure Dredger
+1 Magda, the Hoardmaster
+1 Reckless Fireweaver (DRC)
+1 Lotho, Corrupt Shirriff
+1 Unstoppable Slasher
+1 Captain Lannery Storm
+1 Xorn
+1 Deadly Dispute (J25)
+1 Olivia, Opulent Outlaw
+1 Swashbuckler Extraordinaire
+1 Breeches, Eager Pillager
+1 Professional Face-Breaker
+1 Claim Jumper
+1 Vincent, Vengeful Atoner
+1 Shadow, Mysterious Assassin
+1 Mari, the Killing Quill
+1 Big Game Hunter
+1 Ruthless Lawbringer
+1 Locke, Treasure Hunter
+1 Goldspan Dragon
+1 Grim Hireling
+1 Rev, Tithe Extractor
+1 Gemcutter Buccaneer
+1 Kambal, Profiteering Mayor
+1 Mirkwood Bats (LTR) 421
+1 Prosper, Tome-Bound
+1 Queen Marchesa
+1 Monologue Tax (SOC)
+1 Smaug the Magnificent
+1 Angelic Sell-Sword
+1 Rakdos, the Muscle
+1 Mahadi, Emporium Master
+1 Shoot the Sheriff
+1 Hell to Pay
+1 Lethal Scheme
+1 Unlicensed Disintegration
+1 Crackling Doom
+1 Get Lost (LCI) 14
+1 Spiteful Banditry
+1 Austere Command (FDC)
+1 Seize the Spoils
+1 Pirate's Pillage
+1 Thrilling Discovery
+1 Inspired Tinkering
+1 Fake Your Own Death
+1 Boros Charm (ONC)
+1 Clever Concealment
+1 At Knifepoint
+1 Big Score (SOC)
+1 Shiny Impetus
+1 Unexpected Windfall (AFR)
+1 Back in Town
+1 Seize the Spotlight
+1 Brass's Bounty
+1 Goldvein Pick
+1 Sticky Fingers
+1 Nomad Outpost (TRC)
+1 Savai Triome (IKO) 312
+1 Shattered Sanctum (TDC)
+1 Desolate Mire
+1 Vault of Champions (CMM)
+1 Dragonskull Summit (ECC)
+1 Sunbaked Canyon
+1 Mines of Moria
+1 Treasure Vault
+1 Raucous Theater
+1 Bleachbone Verge
+1 Sunbillow Verge
+1 Sacred Foundry (CLU)
+1 Blood Crypt (CLU)
+1 Godless Shrine (EOE)
+5 Plains (OTJ) 277
+7 Swamp (OTJ) 281
+8 Mountain (OTJ) 283
+1 Strike It Rich
+
+// Commander
+1 Vihaan, Goldwaker

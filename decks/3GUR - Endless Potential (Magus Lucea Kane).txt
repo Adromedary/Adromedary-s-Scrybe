@@ -1,0 +1,87 @@
+// Flavor: Magus Lucea Kane is the psychic prophet of a Genestealer Cult, half human and half Tyranid. She prepares her world for the Hive Fleet's arrival, and in her hands every brood grows twice as fast as it should.
+// Playstyle: Every spell with X in its cost gets copied, so hydras and Tyranids hit the board in pairs with all their counters. Counter payoffs and haste turn those twin swarms into real threats, and X card draw keeps the hive fed. The bigger you go, the more it pays off.
+
+1 Hormagaunt Horde
+1 Termagant Swarm
+1 Aberrant
+1 Mawloc
+1 Ravener
+1 Tervigon
+1 Zoanthrope
+1 Tyrant Guard
+1 Broodlord
+1 Biophagus
+1 Goldvein Hydra
+1 Mistcutter Hydra
+1 Old One Eye
+1 Shivan Devastator
+1 Apocalypse Hydra
+1 Hooded Hydra
+1 Primordial Hydra
+1 Steelbane Hydra
+1 Vastwood Hydra
+1 Voracious Hydra
+1 Garruk's Uprising (ECC)
+1 Lifeblood Hydra
+1 The Goose Mother
+1 Endless One
+1 Stonecoil Serpent
+1 Hangarback Walker
+1 Walking Ballista
+1 Hardened Scales (40K)
+1 Gargos, Vicious Watcher
+1 Managorger Hydra
+1 Kalonian Hydra
+1 Unbound Flourishing
+1 Hungering Hydra
+1 Benevolent Hydra
+1 Nexos
+1 Winged Hive Tyrant
+1 Oran-Rief Hydra
+1 Clamavus
+1 Sporocyst
+1 Animist's Awakening
+1 Bonfire of the Damned
+1 Stroke of Genius
+1 Mind Spring
+1 Finale of Promise
+1 Blue Sun's Zenith
+1 Inspiring Call (40K)
+1 Condescend
+1 Nature's Lore (MSC)
+1 Jaya's Immolating Inferno
+1 Temur Charm
+1 Farseek (40K)
+1 Beast Within (EOC)
+1 Astral Cornucopia
+1 Incubation Druid (MOC)
+1 Gyre Sage
+1 Rampant Growth (40K)
+1 Three Visits (SOC)
+1 Grow from the Ashes
+1 Bred for the Hunt
+1 The Ozolith
+1 Hydroid Krasis (CLU)
+1 Snakeskin Veil (FDN)
+1 Tyvar's Stand (ONE)
+1 Ketria Triome (IKO) 310
+1 Frontier Bivouac (40K)
+1 Breeding Pool (CLU)
+1 Steam Vents (ECL)
+1 Stomping Ground (CLU)
+1 Hinterland Harbor (SOC)
+1 Sulfur Falls (FRC)
+1 Rootbound Crag (FIC)
+1 Yavimaya Coast (TDC)
+1 Shivan Reef (SOC)
+1 Karplusan Forest
+1 Raging Ravine (BLC)
+1 Lumbering Falls (AFC)
+1 Cinder Glade (40K)
+1 Spire Garden (CLB) 361
+12 Forest (40K) 317
+5 Island (40K) 307
+5 Mountain (40K) 315
+
+// Commander
+1 Magus Lucea Kane

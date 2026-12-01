@@ -1,0 +1,87 @@
+// Flavor: Yurlok guards the oldest, wildest mana of the Scorch Thrash, the kind that burns anyone who can't hold it. He doesn't hoard it, either. He shares it with everyone and simply watches who gets scorched.
+// Playstyle: You flood the whole table with mana at moments when only you can use it, and everyone else burns for what they waste. Your share goes into huge X spells and instant-speed sinks. Doublers like Mana Flare make the gift bigger, and the punishment with it.
+
+1 Thousand-Year Elixir
+1 Magewright's Stone
+1 Quest for Renewal
+1 War's Toll
+1 Seeker of Skybreak (7ED)
+1 Horizon Stone
+1 Omnath, Locus of Mana
+1 Leyline Tyrant
+1 Rosheen Meanderer
+1 Neheb, the Eternal
+1 Grand Warlord Radha
+1 Savage Ventmaw
+1 Utopia Sprawl
+1 Fertile Ground
+1 Overgrowth
+1 Mana Geyser (SOC)
+1 Volcanic Geyser
+1 Mana Flare
+1 Banefire
+1 Exsanguinate
+1 Torment of Hailfire
+1 Fireball
+1 Necrologia
+1 Pestilence
+1 Erebos, God of the Dead
+1 Greed
+1 Lavaleaper
+1 Magus of the Vineyard
+1 Belbe, Corrupted Observer
+1 Zhur-Taa Ancient
+1 Tempt with Vengeance
+1 Tempt with Discovery
+1 Dictate of Karametra
+1 Sylvan Offering (NCC)
+1 Birds of Paradise (MSC)
+1 Crypt Rats
+1 Jund Charm
+1 Maelstrom Pulse (INR)
+1 Bituminous Blast
+1 Terminate (MSC)
+1 Assassin's Trophy
+1 Volcanic Offering
+1 Ob Nixilis Reignited
+1 Vines of Vastwood
+1 Kresh the Bloodbraided
+1 Dragonlord Atarka
+1 Overabundance
+1 Vraska, Golgari Queen
+1 Garruk Wildspeaker
+1 Sarkhan, Fireblood
+1 Valakut Exploration
+1 Bloodbraid Elf (J25)
+1 Vaevictis Asmadi, the Dire
+1 Hull Breach
+1 Kaervek the Merciless (SCD)
+1 Skyshroud Claim
+1 Comet Storm (C20)
+1 Heartbeat of Spring
+1 Ancient Craving
+1 Bonecrusher Giant
+1 Klauth, Unrivaled Ancient
+1 Old Gnawbone (AFR) 296
+1 Chandra, Torch of Defiance
+1 Kolaghan, the Storm's Fury
+1 Savage Lands (ALA)
+1 Ziatora's Proving Ground (SNC) 359
+1 Spire Garden (CLB) 606
+1 Overgrown Tomb (TRK) 289
+1 Blood Crypt (ECL)
+1 Stomping Ground (EOE)
+1 Woodland Cemetery (TDC)
+1 Dragonskull Summit (MSC)
+1 Rootbound Crag (ECC)
+1 Kessig Wolf Run (M3C)
+1 Gruul Turf
+1 Undergrowth Stadium (CMR)
+1 Luxury Suite (CLB)
+1 Raging Ravine (ECC)
+7 Forest (ALA) 246
+9 Mountain (ALA) 242
+6 Swamp (ALA) 238
+
+// Commander
+1 Yurlok of Scorch Thrash

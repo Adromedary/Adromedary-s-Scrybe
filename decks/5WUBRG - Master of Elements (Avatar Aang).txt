@@ -1,0 +1,91 @@
+// Flavor: Aang is the last Airbender and the Avatar, the one person who can master all four elements and keep the spirit and human worlds in balance. With his friends from every nation beside him, he grows from a runaway kid into the Avatar the world needs.
+// Playstyle: Every time you waterbend, earthbend, firebend or airbend, Aang draws a card. Bend all four elements in one turn and he enters the Avatar State, making everything cheaper and hitting the table hard each upkeep. Allies and Lessons from all four nations keep the bending going.
+
+1 The Mechanist, Aerial Artisan
+1 Suki, Courageous Rescuer
+1 Wan Shi Tong, Librarian
+1 Gather the White Lotus
+1 Bender's Waterskin
+1 Bumi, Unleashed
+1 Koh, the Face Stealer
+1 Airbender's Reversal
+1 Haru, Hidden Talent
+1 Earthbending Lesson
+1 Appa, Steadfast Guardian
+1 Toph, the First Metalbender
+1 Sokka, Bold Boomeranger
+1 Appa, Loyal Sky Bison
+1 Earthbender Ascension
+1 Shared Roots
+1 Guru Pathik
+1 Toph, Hardheaded Teacher
+1 Badgermole Cub
+1 The Rise of Sozin
+1 Primevals' Glorious Rebirth
+1 Fire Lord Zuko
+1 Waterbender Ascension
+1 Epic Downfall
+1 Great Divide Guide
+1 Iroh, Tea Master
+1 The Legend of Kyoshi
+1 Sozin's Comet
+1 Ozai, the Phoenix King
+1 Airbender Ascension
+1 Aang's Iceberg
+1 Momo, Friendly Flier
+1 The Earth King
+1 Monk Gyatso
+1 Avatar's Wrath
+1 White Lotus Tile
+1 Sokka, Tenacious Tactician
+1 Fire Lord Azula
+1 Firebending Lesson
+1 Spirit Water Revival
+1 The Legend of Roku
+1 Fire Nation Attacks
+1 Mai, Scornful Striker
+1 The Legend of Yangchen
+1 Destined Confrontation
+1 Katara, Water Tribe's Hope
+1 Yue, the Moon Spirit
+1 Waterbending Lesson
+1 Enter the Avatar State
+1 Katara, the Fearless
+1 Hermitic Herbalist
+1 Airbending Lesson
+1 United Front
+1 Hakoda, Selfless Commander
+1 Ty Lee, Chi Blocker
+1 Firebender Ascension
+1 Day of Black Sun
+1 Zhao, the Moon Slayer
+1 The Legend of Kuruk
+1 Redirect Lightning
+1 Avatar Destiny
+1 Iroh, Grand Lotus
+1 The Walls of Ba Sing Se
+1 Ba Sing Se
+1 Opulent Palace (OTC)
+1 Mystic Monastery (TDM)
+1 Jasmine Dragon Tea Shop
+1 Secret Tunnel
+1 Jungle Shrine (MKC)
+1 Agna Qel'a
+1 Abandoned Air Temple
+1 Fire Nation Palace
+1 Rumble Arena
+1 Realm of Koh
+1 Temple of Plenty
+1 Temple of Enlightenment
+1 Temple of Deceit
+1 Temple of Triumph
+1 Temple of Silence
+1 Temple of Epiphany
+5 Island (TLA) 283
+3 Mountain (TLA) 285
+6 Plains (TLA) 282
+2 Swamp (TLA) 284
+4 Forest (TLA) 286
+
+// Commander
+1 Avatar Aang

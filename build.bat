@@ -1,5 +1,5 @@
 @echo off
-title Building Adromedary's Scrybe 1.0
+title Building Adromedary's Scrybe 2.0
 cd /d "%~dp0"
 
 rem ---- find Python (python, then the py launcher) ----
@@ -25,7 +25,7 @@ if errorlevel 1 goto fail
 echo.
 echo Building Scrybe.exe ...
 %PY% -m PyInstaller --noconfirm --clean --onefile --windowed ^
-  --name Scrybe --icon scrybe.ico --version-file version_info.txt scrybe.py
+  --name Scrybe --icon scrybe.ico --version-file version_info.txt --add-data "decks;decks" scrybe.py
 if errorlevel 1 goto fail
 
 echo.

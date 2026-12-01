@@ -1,0 +1,87 @@
+// Flavor: Obeka is an ogre warlock who learned to cut time into pieces, and she uses that trick to rob the clock itself. When she hits you, the morning simply happens again, and again, and again.
+// Playstyle: Every point of damage Obeka deals gives you another upkeep, so anything that triggers at the start of your turn fires over and over. Suspended spells, Courts, dragon makers and slowly growing threats all cash in at once. Evasion makes sure she connects.
+
+1 Dark Confidant
+1 Bitterbloom Bearer
+1 Dreadhorde Invasion
+1 Creeping Bloodsucker
+1 Keen Duelist
+1 Court of Locthwain
+1 Count on Luck
+1 Thopter Spy Network (FDC)
+1 Forgotten Creation
+1 Indulgent Tormentor
+1 Twilight Prophet
+1 As Foretold
+1 Paradox Haze (TSP) 71
+1 Ancestral Vision
+1 Chaos Warp (MBC)
+1 Lotus Bloom
+1 Mox Tantalite
+1 Jhoira of the Ghitu
+1 Jhoira's Timebug
+1 Court of Vantress
+1 Court of Ambition
+1 Deep-Sea Kraken
+1 Aeon Chronicler
+1 Shivan Meteor
+1 Reality Strobe
+1 Inspiring Refrain
+1 Watcher of Hours
+1 Suspended Sentence
+1 Extravagant Replication (DSC)
+1 Arc Blade
+1 Timecrafting
+1 Rift Elemental
+1 Chronozoa
+1 Clockspinning
+1 Delay
+1 Shivan Sand-Mage
+1 Dragonmaster Outcast
+1 Ring of Xathrid
+1 Dreamtide Whale
+1 Phyrexian Arena (FDN)
+1 Gisa's Favorite Shovel
+1 Aeronaut's Wings
+1 Ring of Valkas
+1 Reality Acid
+1 Shore Up
+1 Court of Ire
+1 Skyline Despot
+1 Fury Charm
+1 Supreme Will
+1 Thassa, God of the Sea
+1 Ring of Evos Isle
+1 Greater Gargadon
+1 Inevitable Betrayal (MH2) 446
+1 Replicating Ring
+1 Whispersilk Cloak (MSC)
+1 Stolen Strategy
+1 Terminal Agony
+1 Bitter Triumph
+1 Sinister Concierge
+1 Epochrasite
+1 Thirst for Discovery
+1 Darkstar Augur
+1 Aqueous Form (CMR)
+1 Molten Collapse
+1 Xander's Lounge (SNC) 358
+1 Gloomlake Verge
+1 Riverpyre Verge
+1 Blazemire Verge
+1 Watery Grave (CLU)
+1 Blackcleave Cliffs (OTC)
+1 Training Center
+1 Darkwater Catacombs
+1 Shadowblood Ridge
+1 Blood Crypt (RVR)
+1 Contaminated Aquifer
+1 Desolate Lighthouse
+1 Steam Vents (CLU)
+1 Rogue's Passage (FDC)
+8 Island (TSP) 286
+7 Swamp (TSP) 290
+7 Mountain (TSP) 294
+
+// Commander
+1 Obeka, Splitter of Seconds

@@ -1,0 +1,86 @@
+// Flavor: The Sen Triplets were three siblings fused into one mind by an Esper experiment. Now they borrow other people's lives, peeking at their thoughts and playing their cards as if they were their own.
+// Playstyle: Each upkeep you lock an opponent's hand and play from it, turning their best cards against them. Theft, stax and taxing effects keep the table from catching up while you spend their resources. Doubling your upkeep lets you rob twice.
+
+1 Gonti, Night Minister
+1 Ingenious Infiltrator
+1 Brainstealer Dragon
+1 Thief of Sanity
+1 Tinybones, the Pickpocket
+1 Hedonist's Trove
+1 Dead Man's Chest
+1 Outrageous Robbery
+1 Siphon Insight
+1 Cunning Rhetoric
+1 Dream-Thief's Bandana
+1 Rogue Class
+1 Nightveil Specter
+1 Mnemonic Betrayal
+1 Arvinox, the Mind Flail
+1 Smirking Spelljacker
+1 King Narfi's Betrayal
+1 Daxos of Meletis
+1 Bribery
+1 Praetor's Grasp
+1 Commandeer (CSP)
+1 Fallen Shinobi
+1 Nashi, Moon Sage's Scion
+1 Blightwing Bandit
+1 Arcane Denial (DRC)
+1 Kami of the Crescent Moon
+1 Temple Bell
+1 Ghirapur Orrery
+1 Telepathy
+1 Anguished Unmaking (SOC)
+1 Esper Charm
+1 Vanish into Eternity
+1 Void Rend
+1 Obscura Charm
+1 Dimir Charm
+1 Tyrant's Scorn
+1 Esper Sentinel
+1 Ghostly Prison (TDC)
+1 Render Silent
+1 Padeem, Consul of Innovation (FDC)
+1 Xanathar, Guild Kingpin
+1 Sphinx of the Second Sun
+1 Desertion
+1 Grand Abolisher
+1 Hostage Taker (OTC)
+1 Thieving Skydiver (LCC)
+1 Ramirez DePietro, Pillager
+1 Malcolm, Keen-Eyed Navigator
+1 Prosperous Thief
+1 Tivit, Seller of Secrets
+1 Knowledge Exploitation
+1 Thada Adel, Acquisitor
+1 Mistblade Shinobi
+1 Acquire
+1 Prosperity
+1 Vision Skeins
+1 Stolen Identity
+1 Abstruse Appropriation
+1 Silent-Blade Oni
+1 Fractured Identity
+1 Spectral Sailor
+1 Keeper of the Accord (MOC)
+1 Vega, the Watcher
+1 Propaganda (FIC)
+1 Arcane Sanctum
+1 Raffine's Tower (SNC) 353
+1 Isolated Chapel (FRC)
+1 Hallowed Fountain (RVR)
+1 Watery Grave (RVR)
+1 Godless Shrine (RVR)
+1 Glacial Fortress (EOC)
+1 Floodfarm Verge (DSK) 259
+1 Seachrome Coast
+1 Drowned Catacomb (FRC)
+1 Sunken Ruins
+1 Nimbus Maze
+1 Idyllic Beachfront
+10 Island (ALA) 234
+7 Swamp (ALA) 239
+6 Plains (ALA) 230
+
+// Commander
+1 Sen Triplets

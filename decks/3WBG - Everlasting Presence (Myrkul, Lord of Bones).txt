@@ -1,0 +1,90 @@
+// Flavor: Myrkul is the Lord of Bones, the god of death in the Forgotten Realms. Nobody escapes him, but he doesn't let his servants go either. They come back as pale spirits that never quite leave.
+// Playstyle: When your creatures die they return as enchantment copies, keeping their abilities without being creatures. Death and enter triggers fire twice, and enchantment payoffs grow with every ghost on the board. A few sac outlets let you choose when to send someone through.
+
+1 Twitching Doll
+1 Skull Prophet
+1 Sanctum Weaver (WOC)
+1 Enduring Vitality
+1 Simulacrum Shaper
+1 Birds of Paradise (FIC)
+1 Sakura-Tribe Elder (DSC)
+1 Burnished Hart
+1 Braids, Arisen Nightmare (DSC)
+1 Wolfwillow Haven
+1 Outcaster Trailblazer
+1 Cathar Commando
+1 Thrashing Brontodon
+1 Cankerbloom
+1 Dauntless Escort
+1 Viscera Seer (LCC)
+1 Avacyn's Pilgrim (MIC)
+1 Spore Frog (MH1)
+1 Priest of Fell Rites
+1 Fiend Hunter
+1 Acidic Slime
+1 Timeless Witness
+1 Charming Prince
+1 Twilight Diviner
+1 Generous Patron
+1 Guardian of Faith
+1 Champion of Dusk
+1 Honest Rutstein
+1 Werefox Bodyguard
+1 Ghostly Dancers
+1 Eidolon of Blossoms
+1 Setessan Champion (WOC)
+1 Archon of Sun's Grace
+1 Grim Guardian
+1 Underworld Coinsmith
+1 Calix, Guided by Fate
+1 Sphere of Safety (RVR)
+1 Starfield Mystic
+1 Jukai Naturalist (WOC)
+1 Killian, Decisive Mentor
+1 Death-Priest of Myrkul
+1 Ajani's Chosen
+1 Ravenous Chupacabra (JMP)
+1 Abzan Charm
+1 Binding the Old Gods (ECC)
+1 Sheltered by Ghosts
+1 Damn
+1 Sythis, Harvest's Hand (CMM)
+1 Karametra's Acolyte
+1 Metamorphosis Fanatic
+1 Regal Behemoth
+1 Satyr Enchanter
+1 Abundant Growth
+1 Doomwake Giant
+1 Sterling Grove
+1 Destiny Spinner
+1 Herald of the Pantheon
+1 Anikthea, Hand of Erebos
+1 Rampart Architect
+1 Topiary Stomper
+1 Atzocan Seer
+1 Llanowar Elves (M19)
+1 Tireless Provisioner (J25)
+1 Mesa Enchantress
+1 Indatha Triome (IKO) 309
+1 Murmuring Bosk
+1 Sungrass Prairie
+1 Temple of Malady
+1 Shadowy Backstreet
+1 Hushwood Verge
+1 Wastewood Verge
+1 Sunlit Marsh
+1 Underground Mortuary
+1 Lush Portico
+1 Razorverge Thicket
+1 Blooming Marsh
+1 Overgrown Tomb (ECL) 350
+1 Miren, the Moaning Well
+1 Temple Garden (RVR)
+1 Godless Shrine (CLU)
+1 Sandsteppe Citadel (ECC)
+8 Forest (AFR) 278
+6 Plains (AFR) 262
+5 Swamp (AFR) 270
+
+// Commander
+1 Myrkul, Lord of Bones

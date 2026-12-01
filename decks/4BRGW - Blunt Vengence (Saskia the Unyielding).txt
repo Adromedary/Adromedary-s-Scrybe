@@ -1,0 +1,101 @@
+// Flavor: Saskia is a Mardu-born warlord who never forgets a wrong. She picks one enemy before the fighting starts, and from then on every blow her army lands somewhere also lands on that enemy.
+// Playstyle: Choose the player who wronged you or whoever is ahead, and every hit your creatures land echoes onto them. Goad effects push the other players' armies into each other while yours chips at everyone. Hit back hard at anyone who comes for you, and let the grudge do the rest.
+
+1 Ilysian Caryatid
+1 Leyline Prowler
+1 Great Forest Druid
+1 Llanowar Loamspeaker
+1 Beastcaller Savant
+1 Krosan Wayfarer
+1 Ondu Giant
+1 Yavimaya Granger
+1 Tender Wildguide
+1 Bloodsoaked Champion
+1 Grenzo, Havoc Raiser
+1 Farseek (C16)
+1 Iroas, God of Victory
+1 Finneas, Ace Archer
+1 Alesha, Who Laughs at Fate
+1 Nature's Lore (EOC)
+1 Ruin Raider
+1 Zurgo Stormrender
+1 Savvy Hunter
+1 Birds of Paradise (BLC)
+1 Breena, the Demagogue
+1 Garna, Bloodfist of Keld
+1 Vengeful Ancestor
+1 Three Visits (FIC)
+1 Marisi, Breaker of the Coil
+1 Ignoble Hierarch (ECC)
+1 Firemane Commando (SOC)
+1 Kardur, Doomscourge (SCD)
+1 Aurelia, the Law Above
+1 Flickerwisp
+1 Toski, Bearer of Secrets (MKC)
+1 Ohran Frostfang
+1 Kazuul, Tyrant of the Cliffs
+1 Dune-Brood Nephilim
+1 Wingmate Roc
+1 Voja, Jaws of the Conclave
+1 Rhythm of the Wild (LCC)
+1 Vengeful Pharaoh
+1 Skarrgan Firebird
+1 Boros Charm (C16)
+1 Revenge of Ravens
+1 Curse of Opulence
+1 Disrupt Decorum
+1 Agitator Ant
+1 Mardu Ascendancy
+1 Comeuppance
+1 Reciprocate
+1 Taunt from the Rampart
+1 Inevitable Defeat
+1 Unleash the Inferno
+1 Mortality Spear
+1 Hurl Through Hell
+1 Mythos of Nethroi
+1 Karazikar, the Eye Tyrant
+1 Gahiji, Honored One
+1 Baeloth Barrityl, Entertainer
+1 Brazen Cannonade
+1 Howl of the Horde
+1 Behemoth Sledge
+1 Goblin Spymaster
+1 Gutless Plunderer
+1 Putrefy (C16)
+1 Maul of the Skyclaves
+1 Bloodthirsty Blade
+1 Godless Shrine (RNA)
+1 Mossfire Valley
+1 Radiant Summit
+1 Haunted Mire
+1 Copperline Gorge
+1 Radiant Grove
+1 Nurturing Peatland
+1 Festering Thicket
+1 Wooded Ridgeline
+1 Geothermal Bog
+1 Glittering Massif
+1 Abraded Bluffs
+1 Grove of the Burnwillows
+1 Stomping Ground (RVR)
+1 Temple Garden (GRN)
+1 Overgrown Tomb (ECL) 266
+1 Sacred Foundry (GRN)
+1 Restless Ridgeline
+1 Restless Bivouac
+1 Restless Cottage
+1 Restless Vents
+1 Restless Prairie
+1 Thornspire Verge
+1 Indatha Triome (IKO) 248
+1 Ziatora's Proving Ground (SNC) 295
+1 Savai Triome (IKO) 253
+1 Jetmir's Garden (SNC) 291
+3 Mountain (C16) 346
+2 Swamp (C16) 343
+2 Forest (C16) 349
+2 Plains (C16) 337
+
+// Commander
+1 Saskia the Unyielding

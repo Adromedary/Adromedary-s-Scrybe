@@ -1,0 +1,77 @@
+// Flavor: Giada was born in New Capenna as the angels' last hope, sealed away until the city needed her most. When she finally woke, the host followed her down from the sky, each angel brighter than the one before.
+// Playstyle: Every angel enters bigger for each angel already on your side, so the order you play them matters. Giada helps cast them early, a few anthems and lifelink pieces keep the host strong, and heavenly wraths clear the ground while your fliers rule the skies.
+
+1 Speaker of the Heavens
+1 Baneslayer Angel
+1 Monologue Tax (MSC)
+1 Serra the Benevolent
+1 Emeria Shepherd (FDC)
+1 Sephara, Sky's Blade
+1 Segovian Angel
+1 Lyra, Archangel of Dawn
+1 Ghostly Prison (SOC)
+1 Resplendent Angel
+1 Sun Titan
+1 Court of Grace
+1 Pearl Medallion
+1 Angel of Vitality
+1 Entreat the Angels
+1 Austere Command (TRC)
+1 Secret Rendezvous
+1 Exemplar of Light
+1 Elspeth Conquers Death (THB) 13
+1 Wrath of God
+1 Elspeth Resplendent
+1 Emeria Angel (TDC)
+1 Righteous Valkyrie
+1 Linvala, Keeper of Silence
+1 Platinum Angel
+1 Authority of the Consuls
+1 Battle Angels of Tyr
+1 Archaeomancer's Map
+1 Settle the Wreckage
+1 Angel of Serenity
+1 Rebuff the Wicked
+1 Firemane Commando (FDC)
+1 Heliod's Intervention
+1 Lyra Dawnbringer
+1 Akroma, Angel of Wrath
+1 Angel of Sanctions
+1 Youthful Valkyrie
+1 Inspiring Overseer
+1 Angel of Jubilation
+1 Sunblast Angel
+1 Cleric Class
+1 Starnheim Aspirant
+1 Restoration Angel
+1 Herald of Eternal Dawn
+1 Ajani's Welcome
+1 Angelic Field Marshal
+1 Ascend from Avernus
+1 Cathars' Crusade
+1 Swords to Plowshares (TRC)
+1 Disenchant
+1 Dazzling Angel
+1 Angel of Finality
+1 Valkyrie Harbinger
+1 Brave the Elements
+1 Unbreakable Formation (RVR)
+1 Archangel of Thune
+1 Avacyn, Angel of Hope
+1 Bishop of Wings
+1 Herald's Horn (TRC)
+1 Angelic Accord
+1 Herald of War
+1 The Book of Exalted Deeds
+1 Metropolis Reformer
+1 Angelic Chorus
+1 Reya Dawnbringer
+1 Seraph Sanctuary
+1 Castle Ardenvale (TDC)
+1 Angel of Destiny
+1 Emeria, the Sky Ruin
+1 War Room
+30 Plains (DMU) 262
+
+// Commander
+1 Giada, Font of Hope

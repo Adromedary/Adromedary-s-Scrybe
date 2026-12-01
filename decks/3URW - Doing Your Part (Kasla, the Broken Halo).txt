@@ -1,0 +1,91 @@
+// Flavor: Kasla is an angel who lost her halo but never her purpose. She leads the ordinary people of the city, who learn that every small hand helps. Nobody is too small to matter when the whole crowd pulls together.
+// Playstyle: Tokens pile up fast and pay for convoke spells, and every convoke spell draws a card through Kasla. Big swings like board wipes and card draw come out cheap because the crowd taps for them. Anthems and damage multipliers turn the crowd into an army.
+
+1 Stoke the Flames
+1 Meeting of Minds
+1 Devouring Light
+1 Chant of Vitu-Ghazi
+1 Venerated Loxodon
+1 Ephemeral Shields
+1 Crowd's Favor
+1 Impact Tremors (DTK)
+1 Temporal Cleansing
+1 Obelisk of Urd
+1 Seraph of the Masses
+1 Flight of Equenauts
+1 Knight-Errant of Eos
+1 Flockchaser Phantom
+1 Wildfire Awakener
+1 Cut Short
+1 Protective Response
+1 Banishing Light (EOE)
+1 The Wandering Rescuer
+1 Winter, Team Player
+1 Harmonized Crescendo
+1 Artistic Refusal
+1 Keeper of the Accord (MKC)
+1 Bennie Bracks, Zoologist
+1 Burning Sun's Fury
+1 Zephyr Singer
+1 Nesting Dovehawk
+1 Chief Engineer
+1 Young Pyromancer (J25)
+1 Murmuring Mystic (OTC)
+1 Secure the Wastes
+1 Raise the Alarm (CMR)
+1 Transcendent Message
+1 Whirler Rogue
+1 Captain of the Watch
+1 Conclave Tribunal
+1 City on Fire (MOM) 135
+1 Mentor of the Meek (INR)
+1 Jeskai Ascendancy
+1 Monastery Mentor (MOM)
+1 Assemble the Legion
+1 Springleaf Drum
+1 Austere Command (MSC)
+1 Heraldic Banner
+1 Third Path Iconoclast (OTC)
+1 Collective Effort
+1 Brave the Sands (C16)
+1 Hour of Reckoning
+1 Jeskai Charm
+1 Lightning Helix (RVR)
+1 Kykar, Wind's Fury
+1 Elspeth, Sun's Champion (BLC)
+1 Wand of the Worldsoul
+1 Disruptor of Currents
+1 Merrow Skyswimmer
+1 Wicked Slumber
+1 Saint Traft and Rem Karolus
+1 Interdisciplinary Mascot
+1 Goldnight Commander
+1 Hero of Bladehold
+1 Emeria Angel (MOC)
+1 Increasing Devotion
+1 Gideon, Ally of Zendikar
+1 Whirlwind of Thought
+1 Raugrin Triome (IKO) 311
+1 Mystic Monastery (TRC)
+1 Sacred Foundry (RVR)
+1 Hallowed Fountain (CLU)
+1 Steam Vents (RVR)
+1 Glacial Fortress (MSC)
+1 Clifftop Retreat (MSC)
+1 Sulfur Falls (MSC)
+1 Prairie Stream (MSC)
+1 Adarkar Wastes (TDC)
+1 Battlefield Forge (FRC)
+1 Shivan Reef (EOC)
+1 Inspiring Vantage (KLD)
+1 Spirebluff Canal (KLD)
+1 Kor Haven
+1 Port Town (MSC)
+1 Furycalm Snarl (MSC)
+1 Frostboil Snarl (MSC)
+8 Plains (MOM) 277
+5 Island (MOM) 278
+5 Mountain (MOM) 280
+
+// Commander
+1 Kasla, the Broken Halo

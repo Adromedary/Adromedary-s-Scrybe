@@ -1,0 +1,78 @@
+// Flavor: Krenko runs Tin Street the only way a goblin knows how: with more goblins. Every problem gets the same answer, and the answer keeps doubling. Nobody on Ravnica is quite sure how many of them work for him.
+// Playstyle: Keep Krenko alive long enough to tap him, and the mob doubles every turn. Lords, haste and mass pump turn a pile of 1/1s into a real threat, while burn and sacrifice outlets cash the extras in for damage. It's loud, fast and a little out of control, just like the goblins.
+
+1 Dark-Dweller Oracle
+1 Goblin King
+1 Goblin Trashmaster
+1 General Kreat, the Boltbringer
+1 Skirk Prospector
+1 Impact Tremors (FDN)
+1 Frenzied Goblin
+1 Tormenting Voice
+1 Massive Raid
+1 Volley Veteran
+1 Squee, the Immortal
+1 Goblin War Strike
+1 Relentless Assault
+1 Outnumber
+1 Searslicer Goblin
+1 Goblin Matron
+1 Raid Bombardment
+1 Siege-Gang Lieutenant
+1 Faithless Looting (SOC)
+1 Goblin Chieftain
+1 Purphoros, God of the Forge
+1 Goblin Negotiation
+1 Beetleback Chief
+1 Muxus, Goblin Grandee
+1 Goblin Lackey
+1 Goblin Bombardment
+1 Goblin Motivator
+1 Krenko's Command
+1 Cathartic Reunion
+1 Treasure Nabber
+1 Goblin Recruiter
+1 Goblin Grenade
+1 Krenko, Tin Street Kingpin
+1 Shared Animosity
+1 Goblin War Party
+1 Shock
+1 Rundvelt Hordemaster
+1 Legion Warboss
+1 Coat of Arms
+1 Battle Hymn
+1 Goblin Sharpshooter
+1 Foundry Street Denizen
+1 Goblin Instigator
+1 Goblin Piledriver
+1 Goblin Warchief
+1 Hordeling Outburst
+1 Howlsquad Heavy
+1 Goblin Chirurgeon
+1 Gempalm Incinerator
+1 Abrade (TRC)
+1 Hobgoblin Bandit Lord
+1 Mogg War Marshal
+1 Battle Cry Goblin
+1 Dragon Fodder
+1 Ruby Medallion
+1 Goblin Chainwhirler
+1 Goblin Ringleader
+1 Skullclamp
+1 Warren Instigator
+1 Pashalik Mons
+1 Brightstone Ritual
+1 Empty the Warrens
+1 City on Fire (MOM) 363
+1 Siege-Gang Commander
+1 Conspicuous Snoop
+1 Den of the Bugbear
+1 Goblin Burrows
+1 Forgotten Cave
+1 Castle Embereth (TDC)
+1 Goblin Rabblemaster
+1 Three Tree City (BLB) 340
+29 Mountain (DMU) 271
+
+// Commander
+1 Krenko, Mob Boss

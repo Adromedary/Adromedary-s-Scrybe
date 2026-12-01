@@ -1,0 +1,91 @@
+// Flavor: Teysa Karlov is the Orzhov's sharpest lawyer, and she knows that in Ravnica even death comes with paperwork. With her signature on the contract, every soul pays its debt twice.
+// Playstyle: Teysa doubles your death triggers, so every creature that dies gives you twice the value. Make spirits and fodder, sacrifice them for cards and drain, and let the flying ghost army finish what the contracts started.
+
+1 Ministrant of Obligation
+1 Tithe Taker
+1 Imperious Oligarch
+1 Orzhov Enforcer
+1 Zulaport Cutthroat (CLB)
+1 Seraph of the Scales
+1 Doomed Traveler
+1 Hallowed Spiritkeeper
+1 Requiem Angel
+1 Syr Konrad, the Grim (MKC)
+1 Carrier Thrall
+1 Sifter of Skulls
+1 Hanged Executioner
+1 Selfless Spirit
+1 Teysa, Orzhov Scion
+1 Karlov of the Ghost Council
+1 Mirkwood Bats (LTR) 546
+1 Elas il-Kor, Sadistic Pilgrim
+1 Athreos, God of Passage
+1 Blood Artist (DSC)
+1 Cruel Celebrant
+1 Falkenrath Noble
+1 Morbid Opportunist
+1 Midnight Reaper (DRC)
+1 Carrion Feeder (MH1)
+1 Bastion of Remembrance
+1 Tithe Drinker
+1 Viscera Seer (TDC)
+1 Pawn of Ulamog (C17)
+1 Field of Souls
+1 Lingering Souls
+1 Spectral Procession
+1 Grim Haruspex (C19)
+1 Sorin, Lord of Innistrad
+1 Bitterblossom
+1 Intangible Virtue
+1 Hidden Stockpile
+1 Dark Prophecy
+1 Kaya's Ghostform
+1 Bartolomé del Presidio
+1 Anguished Unmaking (TRC)
+1 Despark
+1 Utter End
+1 Mortify (FDN)
+1 Vindicate (FIC)
+1 Kaya's Guile
+1 Kaya's Wrath
+1 Merciless Eviction
+1 Season of Loss
+1 Painful Truths
+1 Raise the Alarm (J25)
+1 Ophiomancer
+1 Twilight Drover
+1 Mentor of the Meek (HOC)
+1 Luminous Broodmoth
+1 Kaya, Orzhov Usurper
+1 Village Rites (J25)
+1 Deadly Dispute (TDC)
+1 Cauldron Haze
+1 Return to the Ranks
+1 Elspeth, Sun's Champion (FRC)
+1 Indulgent Aristocrat
+1 Elenda, the Dusk Rose
+1 Doomed Dissenter
+1 Godless Shrine (TRK)
+1 Isolated Chapel (TRC)
+1 Vault of the Archangel
+1 Scoured Barrens
+1 Caves of Koilos (FRC)
+1 Orzhov Basilica
+1 Mortuary Mire
+1 High Market (FIC)
+1 Shambling Vent
+1 Concealed Courtyard
+1 Silent Clearing
+1 Fetid Heath
+1 Shineshadow Snarl
+1 Restless Fortress
+1 Starlit Sanctum
+1 Tainted Field
+1 Shattered Sanctum (SOS)
+1 Vault of Champions (TRC)
+1 Phyrexian Tower (UMA)
+10 Plains (GK2) 50
+7 Swamp (GK2) 51
+
+// Commander
+1 Teysa Karlov

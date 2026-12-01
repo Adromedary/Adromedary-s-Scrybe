@@ -1,0 +1,76 @@
+// Flavor: Gisa has always been the sibling who raises the dead the loud way. Now she rides with the outlaws of Thunder Junction, and every crime she commits wakes a little more of the graveyard. Her zombies don't stay down, and they don't stay quiet either.
+// Playstyle: Pick a fight with someone every turn, even a small one, and two zombies climb out to join you. The horde grows fast, hits harder with Gisa around, and gets fed into sacrifice outlets when it's time to drain the table. Whatever dies tends to come right back.
+
+1 Priest of Forgotten Gods
+1 Stronghold Assassin
+1 The Meathook Massacre
+1 Liliana's Mastery
+1 Murderous Rider
+1 Geralf's Messenger
+1 Gravespawn Sovereign
+1 Bloodchief's Thirst
+1 Accursed Marauder
+1 Ashnod's Altar
+1 Graveborn Muse
+1 Rot Hulk
+1 Go for the Throat
+1 Lord of the Undead
+1 Undead Warchief
+1 Grave Titan
+1 Ayara, First of Locthwain
+1 Sheoldred, the Apocalypse
+1 Liliana, Death's Majesty
+1 Village Rites (INR)
+1 Defile
+1 Reassembling Skeleton
+1 Agent of Erebos
+1 Undead Augur
+1 Lord of the Accursed
+1 Endless Ranks of the Dead
+1 Liliana, Dreadhorde General
+1 Corrupted Conviction
+1 Feed the Swarm
+1 Relentless Dead
+1 Victimize
+1 Abattoir Ghoul
+1 Zul Ashur, Lich Lord
+1 Warren Soultrader
+1 Phyrexian Arena (FDC)
+1 Gray Merchant of Asphodel (FDC)
+1 Diregraf Colossus
+1 Rotting Regisaur
+1 Geth's Verdict
+1 Gravecrawler
+1 Death Baron
+1 Grave Pact
+1 Scourge of Nel Toth
+1 Champion of the Perished
+1 Deadly Dispute (MSC)
+1 Midnight Reaper (FDC)
+1 No Mercy
+1 Kindred Dominance
+1 Withered Wretch
+1 Sign in Blood
+1 Plague Belcher
+1 Liliana's Reaver
+1 Jet Medallion
+1 Zulaport Cutthroat (SOC)
+1 Attrition
+1 Ghoulcaller Gisa
+1 Imp's Mischief
+1 Zombie Master
+1 Vindictive Lich
+1 Army of the Damned
+1 Night's Whisper
+1 Headless Rider
+1 Gisa, Glorious Resurrector
+1 Cemetery Reaper
+1 Tomb Tyrant
+1 Mikaeus, the Unhallowed
+1 Bojuka Bog
+1 Castle Locthwain
+1 Phyrexian Tower (MH3)
+31 Swamp (DMU) 268
+
+// Commander
+1 Gisa, the Hellraiser

@@ -1,0 +1,86 @@
+// Flavor: Niv-Mizzet founded the Izzet League and still treats Ravnica as his personal laboratory. Every spell anyone casts is just more data, and every new idea he has comes out as a bolt of lightning.
+// Playstyle: Cast lots of cheap instants and sorceries. With Niv out, each spell draws a card and each card drawn pings something, so the deck turns spell after spell into a stream of damage. Counters and burn keep the dragon safe until the barrage takes over.
+
+1 Izzet Locket
+1 Coldsteel Heart
+1 Firemind Vessel
+1 Seething Song
+1 Pyretic Ritual
+1 Fact or Fiction
+1 Consider
+1 Thrill of Possibility
+1 Fire // Ice
+1 Izzet Charm
+1 Electrolyze
+1 Prismari Command (SOC)
+1 Opt (J25)
+1 Magma Jet
+1 Think Twice
+1 Chart a Course
+1 Deep Analysis
+1 Prophetic Bolt
+1 Faithless Looting (TDC)
+1 Remand
+1 Exclude
+1 Stubborn Denial
+1 Lightning Bolt
+1 Expressive Iteration (SOC)
+1 Mizzium Mortars
+1 Ponder
+1 Turn // Burn
+1 Fiery Confluence
+1 Rolling Thunder
+1 Anger of the Gods
+1 Comet Storm (CMR)
+1 Crackle with Power
+1 Expansion // Explosion
+1 Epic Experiment
+1 Firemind's Research
+1 Mercurial Chemister
+1 Improbable Alliance
+1 Ominous Seas
+1 Izzet Chemister
+1 Goblin Electromancer
+1 Crackling Drake
+1 Murmuring Mystic (J25)
+1 Third Path Iconoclast (TDC)
+1 Melek, Izzet Paragon
+1 Guttersnipe
+1 Electrostatic Field
+1 Brainstorm (FRC)
+1 Hypersonic Dragon
+1 Frantic Search
+1 Preordain
+1 Storm-Kiln Artist (SOC)
+1 Counterspell (DSC)
+1 Archmage Emeritus (FIC)
+1 Sprite Dragon
+1 Thermo-Alchemist
+1 Peek
+1 Burst Lightning
+1 Arcane Denial (SOC)
+1 Sublime Epiphany
+1 Niv-Mizzet, Dracogenius
+1 Dreadhorde Arcanist
+1 Mana Geyser (FDC)
+1 Firebrand Archer
+1 Serum Visions
+1 Steam Vents (TRK)
+1 Sulfur Falls (TRC)
+1 Shivan Reef (FRC)
+1 Izzet Boilerworks
+1 Cascade Bluffs
+1 Spirebluff Canal (OTJ)
+1 Fiery Islet
+1 Swiftwater Cliffs
+1 Thundering Falls
+1 Stormcarved Coast
+1 Frostboil Snarl (TRC)
+1 Volatile Fjord
+1 Castle Embereth (ONC)
+1 Izzet Guildgate
+11 Island (GK1) 48
+11 Mountain (GK1) 49
+
+// Commander
+1 Niv-Mizzet, Parun

@@ -1,0 +1,87 @@
+// Flavor: Feather was an angel who lost her way and her wings, and came back by choosing to fight for others. Every spell she channels into an ally returns to her hand, because she never gives up on anyone.
+// Playstyle: Suit up one flying creature with cheap protection and pump spells. Feather returns each one you cast on your own creature to your hand at end of turn, so the same tricks get used again and again. It plays like a lean, scrappy voltron deck that's hard to pin down.
+
+1 Assault Strobe
+1 Temur Battle Rage
+1 Titan's Strength
+1 Defiant Strike
+1 Expedite
+1 Shelter
+1 Gods Willing
+1 Apostle's Blessing
+1 Ajani's Presence
+1 Emerge Unscathed
+1 Boon of Safety
+1 Valorous Stance
+1 Boros Charm (FDN)
+1 Crimson Wisps
+1 Ancestral Anger
+1 Fists of Flame
+1 Sudden Breakthrough
+1 Swords to Plowshares (FRC)
+1 Infuriate
+1 Soul's Fire
+1 Brute Strength
+1 Run Amok
+1 Take Up the Shield
+1 Blacksmith's Skill
+1 Champion's Helm (FIC)
+1 Darksteel Plate
+1 Sunforger
+1 Blackblade Reforged
+1 Loxodon Warhammer
+1 Rogue's Gloves
+1 Sword of Vengeance
+1 Spirit Mantle
+1 Sentinel's Eyes
+1 Psychotic Fury
+1 Unquestioned Authority
+1 Sigarda's Aid (CMR)
+1 Giver of Runes
+1 Young Pyromancer (TDC)
+1 Storm-Kiln Artist (TDC)
+1 Sram, Senior Edificer (SOC)
+1 Clarion Spirit
+1 Wall of Omens (TDC)
+1 Tajic, Legion's Edge
+1 Leonin Lightscribe
+1 Stirring Hopesinger
+1 Pia and Kiran Nalaar
+1 Monastery Swiftspear
+1 Tenth District Legionnaire
+1 Monastery Mentor (TDC)
+1 Zada, Hedron Grinder
+1 Puresteel Paladin (FIC)
+1 Lightning Helix (MKM)
+1 Get Lost (LCI) 333
+1 Abrade (FDC)
+1 Rip Apart
+1 Angelfire Ignition
+1 Loran's Escape (BRO) 14
+1 Banishing Light (HOC)
+1 Sweltering Suns
+1 Wear // Tear
+1 Outpost Siege
+1 Unexpected Windfall (FDC)
+1 Light Up the Stage
+1 Reckless Impulse
+1 Leyline of Resonance
+1 Hammer of Purphoros
+1 Sacred Foundry (TRK)
+1 Clifftop Retreat (TRC)
+1 Inspiring Vantage (OTJ)
+1 Battlefield Forge (TRC)
+1 Rugged Prairie
+1 Needle Spires
+1 Sundown Pass
+1 Spectator Seating
+1 Boros Garrison
+1 Elegant Parlor
+1 Furycalm Snarl (TRC)
+1 Arena of Glory
+1 Castle Embereth (CLB)
+11 Plains (GK1) 100
+10 Mountain (GK1) 101
+
+// Commander
+1 Feather, the Redeemed

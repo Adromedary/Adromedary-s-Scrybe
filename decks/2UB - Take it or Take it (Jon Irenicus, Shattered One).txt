@@ -1,0 +1,86 @@
+// Flavor: Jon Irenicus is the elven mage of Baldur's Gate who steals souls and calls it research. His gifts always come with strings attached, and the person who accepts one usually regrets it.
+// Playstyle: Give your opponents creatures they don't want, the kind that hurt their owner or carry nasty drawbacks, while Jon makes them stronger and forces them to attack. You draw cards as the gifts suffer, and a bit of control keeps the table from turning the tables back on you.
+
+1 Invisible Stalker
+1 Propaganda (MSC)
+1 Abyssal Persecutor
+1 Slither Blade
+1 Tormented Soul
+1 Baleful Strix (FIC)
+1 Drinker of Sorrow
+1 Mulldrifter
+1 Watcher for Tomorrow
+1 Shriekmaw
+1 Ravenous Chupacabra (CLB)
+1 Skinrender
+1 Gonti, Lord of Luxury
+1 Venser, Shaper Savant (2X2)
+1 Man-o'-War
+1 Fleshbag Marauder (DRC)
+1 Plaguecrafter (RVR)
+1 Shadowborn Demon
+1 Gray Merchant of Asphodel (SCD)
+1 Thieving Skydiver (OTC)
+1 Greater Harvester
+1 Puppeteer Clique
+1 Glen Elendra Archmage (UMA)
+1 Lesser Masticore
+1 Supernatural Stamina
+1 Feign Death
+1 Not Dead After All
+1 Grinning Demon
+1 Flesh Reaver
+1 Demonic Taskmaster
+1 Desecration Elemental
+1 Desecration Demon
+1 Sepulchral Primordial
+1 Psychosis Crawler
+1 Nadir Kraken
+1 Read the Bones
+1 Into the Flood Maw
+1 Aetherize (FDN)
+1 Flood of Tears
+1 Wrong Turn
+1 Into the Roil
+1 Ebon Drake
+1 Master of the Feast
+1 Vow of Flight
+1 Assault Suit
+1 Long River's Pull
+1 Evil Eye of Orms-by-Gore
+1 Sheoldred's Edict
+1 Commandeer (CMM)
+1 Liliana's Triumph
+1 Price of Fame
+1 Hero's Downfall
+1 Drown in the Loch
+1 Phyrexian Negator
+1 Midnight Clock
+1 Vampire Nighthawk
+1 Merciless Executioner
+1 Sea Gate Oracle
+1 Burglar Rat
+1 Doom Whisperer
+1 Archfiend of the Dross
+1 Hostage Taker (MB2)
+1 Clone
+1 Dauthi Horror
+1 Watery Grave (TRK)
+1 Drowned Catacomb (TRC)
+1 Darkslick Shores
+1 Choked Estuary
+1 Sunken Hollow
+1 Dimir Aqueduct
+1 Morphic Pool
+1 Fetid Pools
+1 Jwar Isle Refuge
+1 Shipwreck Marsh
+1 Undercity Sewers
+1 River of Tears
+1 Rogue's Passage (TRC)
+1 Underground River (TRC)
+9 Island (GK1) 24
+13 Swamp (GK1) 25
+
+// Commander
+1 Jon Irenicus, Shattered One

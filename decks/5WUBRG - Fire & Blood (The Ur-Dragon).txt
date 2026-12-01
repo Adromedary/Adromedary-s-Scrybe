@@ -1,0 +1,89 @@
+// Flavor: The Ur-Dragon is the first dragon, the ancestor every dragon on every plane descends from. Its bloodline burns through the dragonlords, the eggs and the old wyrms, and they all answer when it calls.
+// Playstyle: The Ur-Dragon makes every dragon cheaper and draws cards whenever dragons attack, dropping extra permanents into play. Ramp early, land a few mid-size flyers and swing wide with several dragons instead of one giant. Tiamat and Miirym keep the dynasty growing.
+
+1 Dragonlord's Servant
+1 Dragonspeaker Shaman
+1 Scaled Nurturer
+1 Acolyte of Bahamut
+1 Rivaz of the Claw
+1 Ganax, Astral Hunter
+1 Reach the Horizon
+1 Prishe's Wanderings
+1 Growth Spasm
+1 Primal Growth
+1 Dragon Egg
+1 Korlessa, Scale Singer
+1 Gadrak, the Crown-Scourge
+1 Patron of the Arts
+1 Draconic Muralists
+1 Dragonborn Champion
+1 Opportunistic Dragon
+1 Territorial Hellkite
+1 Magmatic Hellkite
+1 Parapet Thrasher
+1 Verix Bladewing
+1 Thunderbreak Regent
+1 Atsushi, the Blazing Sky
+1 Ebondeath, Dracolich
+1 Immersturm Predator
+1 Lozhan, Dragons' Legacy
+1 Junji, the Midnight Sky
+1 Glorybringer
+1 Demanding Dragon
+1 Scourge of Valkas
+1 Shadrix Silverquill
+1 Sunscorch Regent
+1 Ao, the Dawn Sky
+1 Timeless Dragon
+1 Rith, Liberated Primeval
+1 Spinerock Tyrant
+1 Rapacious Dragon
+1 Iymrith, Desert Doom
+1 Dragonlord Ojutai
+1 Dragonlord Dromoka
+1 Dragonlord Kolaghan
+1 Teneb, the Harvester
+1 Kokusho, the Evening Star
+1 Bladewing the Risen
+1 Hellkite Courser
+1 Dragon's Hoard
+1 Spit Flame
+1 Nature's Lore (CMM)
+1 Dragon's Fire
+1 Farseek (BLC)
+1 Witherbloom Charm
+1 Beast Within (TDC)
+1 Utvara Hellkite
+1 Atarka, World Render
+1 Urza's Incubator (DMR)
+1 Miirym, Sentinel Wyrm
+1 Sarkhan's Unsealing
+1 Crucible of Fire
+1 Tiamat
+1 Draconic Lore
+1 Old Gnawbone (AFR) 197
+1 Stormbreath Dragon
+1 Sarkhan, Soul Aflame
+1 Haven of the Spirit Dragon
+1 Crucible of the Spirit Dragon
+1 Temple of the Dragon Queen
+1 Maelstrom of the Spirit Dragon
+1 Pillar of the Paruns
+1 Cavern of Souls (LTC)
+1 Nomad Outpost (FIC)
+1 Jetmir's Garden (SNC) 250
+1 Savage Lands (ECC)
+1 Mystic Monastery (EOC)
+1 Xander's Lounge (SNC) 294
+1 Stomping Ground (GTC)
+1 Blood Crypt (RTR)
+1 Steam Vents (GPT)
+1 Sacred Foundry (RAV)
+3 Plains (DTK) 250
+3 Island (DTK) 253
+4 Swamp (DTK) 256
+7 Mountain (DTK) 259
+5 Forest (DTK) 262
+
+// Commander
+1 The Ur-Dragon

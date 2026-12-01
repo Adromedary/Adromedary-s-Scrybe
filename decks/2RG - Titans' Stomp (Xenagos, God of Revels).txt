@@ -1,0 +1,86 @@
+// Flavor: Xenagos was a satyr who threw such a wild party that he became a god of it. In his revels, the biggest beast in the room always gets a little bigger and a lot angrier.
+// Playstyle: Ramp quickly into huge creatures, and Xenagos doubles the power of one each turn and gives it haste. A few titans and stompy dinosaurs end games in a couple of swings, so the plan is simple: get big, get there first, and trample over whatever is in the way.
+
+1 Rampant Growth (TRC)
+1 Anzrag, the Quake-Mole
+1 Garruk, Primal Hunter (C21)
+1 Ram Through (FDC)
+1 Goreclaw, Terror of Qal Sisma
+1 Domri, Anarch of Bolas
+1 Giant Adephage
+1 Goblin Anarchomancer
+1 Garruk's Uprising (FDC)
+1 Guardian Project (RVR)
+1 Pathbreaker Ibex
+1 Tamiyo's Safekeeping (FDC)
+1 Sakura-Tribe Elder (TDC)
+1 Quartzwood Crasher
+1 Ruric Thar, the Unbowed
+1 Rampaging Ferocidon (XLN)
+1 Nature's Lore (TRC)
+1 Beast Within (FDC)
+1 Thrasta, Tempest's Roar
+1 Kogla, the Titan Ape
+1 Llanowar Elves (J25)
+1 Birds of Paradise (FDC)
+1 Nylea, God of the Hunt
+1 Traverse the Outlands
+1 Stonehoof Chieftain
+1 Verdant Force
+1 Reclamation Sage (LTC)
+1 Harmonize (FDC)
+1 Moraug, Fury of Akoum
+1 Frenzied Baloth
+1 Elder Gargaroth
+1 Bane of Progress
+1 Fanatic of Rhonas
+1 Hunter's Insight
+1 Ilharg, the Raze-Boar
+1 Tyvar's Stand (SOC)
+1 Eternal Witness (CMM)
+1 Decimate
+1 Etali, Primal Storm (FDN)
+1 Ruby, Daring Tracker
+1 Elemental Bond (FDC)
+1 Malignus
+1 Farseek (TRC)
+1 Beast Whisperer (CLU)
+1 Return of the Wildspeaker (TLE)
+1 Somberwald Sage
+1 Ashroot Animist
+1 Chandra's Ignition
+1 Ghalta, Stampede Tyrant
+1 Selvala, Heart of the Wilds
+1 Overwhelming Stampede
+1 Thunderfoot Baloth
+1 Rhythm of the Wild (RVR)
+1 Greater Good (MB2)
+1 Hydra Omnivore
+1 Kogla and Yidaro
+1 Rishkar's Expertise (FDC)
+1 Ghalta, Primal Hunger
+1 The Great Henge
+1 Three Visits (MSC)
+1 Fierce Empath
+1 Wood Elves (LTC)
+1 Ranging Raptors
+1 Rampaging Baloths (EOC)
+1 Pelakka Wurm
+1 Apex Altisaur
+1 Sheltered Thicket
+1 Stomping Ground (TRK)
+1 Bonders' Enclave (FDC)
+9 Mountain (GK2) 105
+1 Cinder Glade (MSC)
+1 Rootbound Crag (MSC)
+1 Fire-Lit Thicket
+1 Skarrg, the Rage Pits
+1 Temple of Abandon
+1 Kazandu Refuge
+1 Game Trail
+1 Kessig Wolf Run (TDC)
+1 Contested Cliffs
+13 Forest (GK2) 106
+
+// Commander
+1 Xenagos, God of Revels

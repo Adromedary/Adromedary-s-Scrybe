@@ -1,0 +1,90 @@
+// Flavor: Tom Bombadil is the oldest being in Middle-earth, a merry master of the Old Forest who sings his way through every danger. The Ring has no hold on him, and the old stories seem to come alive whenever he's around to tell them.
+// Playstyle: Play Sagas from every plane, and each time one finishes Tom pulls the next one straight into play. Proliferate and counter tricks turn the pages faster, while enchantment payoffs draw cards off every chapter. Once the lore piles up, Tom himself becomes nearly untouchable.
+
+1 There and Back Again
+1 Tale of Tinúviel
+1 Long List of the Ents
+1 The Bath Song
+1 Fall of Gil-galad
+1 Birth of the Imperium
+1 Of Herbs and Stewed Rabbit
+1 One Ring to Rule Them All
+1 Song of Eärendil
+1 The Misty Mountains Cold
+1 Burn, Burn, Tree and Fern
+1 Down in the Valley
+1 Roads Go Ever, Ever On
+1 The Mountain-king's Return
+1 Roll-Roll-Roll-Roll
+1 Old Fat Spider Can't See Me
+1 History of Benalia
+1 The Weatherseed Treaty
+1 Song of Freyalise
+1 The Birth of Meletis
+1 Azusa's Many Journeys
+1 Boseiju Reaches Skyward
+1 Jugan Defends the Temple
+1 The Restoration of Eiganjo
+1 Scroll of Isildur
+1 The Kami War
+1 The Mirari Conjecture
+1 Kumano Faces Kakkazan
+1 Summon: Fenrir
+1 Summon: Ixion
+1 Summon: Primal Garuda
+1 Summon: Yojimbo
+1 The Fall of Lord Konda
+1 War of the Last Alliance
+1 The Cruelty of Gix
+1 Awaken the Honored Dead
+1 Revival of the Ancestors
+1 Setessan Champion (CMM)
+1 Binding the Old Gods (EOC)
+1 Sanctum Weaver (CMM)
+1 Jukai Naturalist (CMM)
+1 The Mending of Dominaria
+1 Summon: Knights of Round
+1 The First Iroan Games
+1 Sigurd, Jarl of Ravensthorpe
+1 Summon: Primal Odin
+1 Goldberry, River-Daughter
+1 Narci, Fable Singer
+1 Satsuki, the Living Lore
+1 Historian's Boon
+1 Weatherlight
+1 Jhoira's Familiar
+1 Sythis, Harvest's Hand (MH2)
+1 Volt Charge
+1 Contentious Plan
+1 In the Darkness Bind Them
+1 Galadriel's Dismissal
+1 Merfolk Skydiver
+1 Summon: Bahamut
+1 Samwise the Stouthearted
+1 Bilbo, Retired Burglar
+1 Oblivion Ring (M13)
+1 Fracture
+1 Hall of Heliod's Generosity
+1 Shire Terrace
+1 The Shire
+1 Rivendell
+1 Minas Tirith
+1 Great Hall of the Citadel
+1 Sandsteppe Citadel (LTC)
+1 Spara's Headquarters (SNC) 293
+1 Raffine's Tower (SNC) 292
+1 Jungle Shrine (OTC)
+1 Temple Garden (RAV)
+1 Hallowed Fountain (DIS)
+1 Godless Shrine (GPT)
+1 Breeding Pool (DIS)
+1 Overgrown Tomb (RVR) 407
+1 Nesting Grounds
+6 Plains (LTR) 262
+5 Forest (LTR) 270
+4 Island (LTR) 264
+3 Mountain (LTR) 268
+3 Swamp (LTR) 266
+
+// Commander
+1 Tom Bombadil

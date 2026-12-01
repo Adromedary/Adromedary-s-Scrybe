@@ -1,0 +1,97 @@
+// Flavor: Nobody in Baldur's Gate says Nine-Fingers Keene's name too loudly. She runs the Guild from the shadows, and every gate in the city answers to her sooner or later. Cross her and you'll find the price is more than you can pay.
+// Playstyle: Keene slips past blockers and every hit she lands pulls another Gate out of the deck. Early on that's pure ramp, and once nine Gates are down each hit refills your hand instead. Rogue tricks keep her connecting while the Gates quietly pay you back.
+
+1 Expedition Map (M3C)
+1 Sylvan Scrying (TSR)
+1 Navigation Orb
+1 Circuitous Route
+1 District Guide
+1 Gatecreeper Vine
+1 Open the Gates
+1 Archelos, Lagoon Mystic
+1 Oracle of Mul Daya (EOC)
+1 Spelunking
+1 Amulet of Vigor
+1 Azusa, Lost but Seeking (CMM)
+1 Sakura-Tribe Scout
+1 Burgeoning
+1 Courser of Kruphix
+1 Cultivator Colossus
+1 Ancient Greenwarden
+1 Hedge Shredder
+1 Splendid Reclamation
+1 Gatekeeper Gargoyle
+1 Guild Summit
+1 Greenside Watcher
+1 Gatebreaker Ram
+1 Gate Colossus
+1 Gateway Sneak
+1 Opal Lake Gatekeepers
+1 Saruli Gatekeepers
+1 Ubul Sar Gatekeepers
+1 Glaive of the Guildpact
+1 Key to the City
+1 Prowler's Helm
+1 Mask of Riddles
+1 Tamiyo's Safekeeping (NEO)
+1 Dryad of the Ilysian Grove (CMM)
+1 Sultai Charm
+1 Reality Shift
+1 Infernal Grasp (ECC)
+1 Way of the Thief
+1 Murder
+1 Crux of Fate
+1 Vraska's Contempt
+1 Tireless Tracker
+1 Explore
+1 Hydroid Krasis (M3C)
+1 Retreat to Coralhelm
+1 Zimone, Quandrix Prodigy
+1 Aesi, Tyrant of Gyre Strait (DSC)
+1 Lotus Cobra (TRC)
+1 Roil Elemental
+1 Snakeskin Veil (J25)
+1 Trailblazer's Boots
+1 Fatal Push
+1 Doom Blade
+1 Lumra, Bellow of the Woods
+1 Explosive Vegetation
+1 Nissa's Pilgrimage
+1 Planar Genesis
+1 Ramunap Excavator
+1 Explore the Underdark
+1 Kodama of the West Tree
+1 Tatyova, Benthic Druid (DSC)
+1 Faerie Mastermind
+1 Pull from Tomorrow
+1 Tishana's Tidebinder (LCI) 81
+1 Baldur's Gate
+1 Basilisk Gate
+1 Black Dragon Gate
+1 Dimir Guildgate
+1 Gateway Plaza
+1 Golgari Guildgate
+1 Gond Gate
+1 Heap Gate
+1 Manor Gate
+1 Sea Gate
+1 Simic Guildgate
+1 Talon Gates of Madara
+1 The Black Gate
+1 Thran Portal
+1 Maze's End
+1 Rogue's Passage (CLB)
+1 Zagoth Triome (IKO) 313
+1 Opulent Palace (ECC)
+1 Overgrown Tomb (TRK) 399
+1 Breeding Pool (EOE)
+1 Watery Grave (EOE)
+1 Woodland Cemetery (ECC)
+1 Hinterland Harbor (MSC)
+1 Plaza of Harmony
+6 Forest (CLB) 467
+3 Island (CLB) 455
+3 Swamp (CLB) 459
+
+// Commander
+1 Nine-Fingers Keene

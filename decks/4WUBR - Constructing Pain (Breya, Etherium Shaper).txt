@@ -1,0 +1,90 @@
+// Flavor: Breya was born as a human and rebuilt herself into an etherium machine, piece by piece. Now she makes artificers look slow, and every tiny thopter she builds is just spare parts waiting to become a weapon.
+// Playstyle: Artifacts that make more artifacts fill the skies with thopters and servos, then Breya melts them down for burn, removal or life. Artifact lands and fast mana keep the factory running, and Sol Ring is right at home here. Your cheap pieces are threats while they fly and ammunition when you need it.
+
+1 Chromatic Star
+1 Chromatic Sphere
+1 Prophetic Prism
+1 Ichor Wellspring
+1 Executioner's Capsule
+1 Ornithopter of Paradise
+1 Nesting Bot
+1 Servo Schematic
+1 Etherium Sculptor
+1 Thopter Mechanic
+1 Jhoira, Weatherlight Captain
+1 Loyal Apprentice
+1 Foundry Inspector
+1 Servo Exhibition
+1 Thopter Fabricator
+1 Sai, Master Thopterist
+1 Breya's Apprentice
+1 Etherium Spinner
+1 Padeem, Consul of Innovation (KLD)
+1 Inspired Inventor
+1 Pia Nalaar
+1 Pia Nalaar, Consul of Revival
+1 Whirler Virtuoso
+1 Jan Jansen, Chaos Crafter
+1 Master of Etherium
+1 Reckless Fireweaver (KLD)
+1 Sol Ring
+1 Thought Monitor
+1 Harried Dronesmith
+1 Enthusiastic Mechanaut
+1 Efficient Construction
+1 Retrofitter Foundry
+1 Thopter Spy Network (DRC)
+1 Hope of Ghirapur
+1 Chief of the Foundry
+1 Filigree Angel
+1 Sharding Sphinx
+1 Urza, Lord High Artificer
+1 Whir of Invention
+1 Myriad Construct
+1 Haunt the Network
+1 Sram's Expertise
+1 Losheel, Clockwork Scholar
+1 Sydri, Galvanic Genius
+1 Dispatch
+1 Galvanic Blast
+1 Darksteel Mutation
+1 Urza's Command
+1 Kayla's Command
+1 Fabricate
+1 Hedron Detonator
+1 Thirst for Knowledge
+1 Reverse Engineer
+1 Ghirapur Aether Grid
+1 Weaponcraft Enthusiast
+1 Angel of Invention
+1 Saheeli, Sublime Artificer
+1 Myr Battlesphere
+1 Daretti, Ingenious Iconoclast
+1 Ingenious Smith
+1 Baleful Strix (BLC)
+1 Akroma's Will (LCC)
+1 Swift Reconfiguration
+1 Vedalken Archmage
+1 Underground Sea
+1 Scrubland
+1 Badlands
+1 Tainted Peak (M3C)
+1 Hallowed Fountain (RTR)
+1 Steam Vents (RTR)
+1 Sacred Foundry (GTC)
+1 Watery Grave (RAV)
+1 Restless Spire
+1 Submerged Boneyard
+1 Coastal Peak
+1 Scorched Geyser
+1 Seat of the Synod
+1 Ancient Den
+1 Great Furnace
+1 Vault of Whispers
+6 Island (KLD) 253
+6 Plains (KLD) 250
+4 Mountain (KLD) 259
+4 Swamp (KLD) 256
+
+// Commander
+1 Breya, Etherium Shaper

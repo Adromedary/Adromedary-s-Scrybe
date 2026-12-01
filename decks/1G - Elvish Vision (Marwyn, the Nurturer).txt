@@ -1,0 +1,76 @@
+// Flavor: Marwyn looks after the young elves of Llanowar, and the forest seems to grow around her. Every new elf that joins the circle makes her stronger, and she gives that strength back to her people as raw green mana.
+// Playstyle: Fill the board with cheap elves so Marwyn grows big, then tap her for a huge pile of mana. Spend it on lords, card draw and more elves until the whole forest is ready to march. One big pump turn usually ends the game.
+
+1 Elvish Warmaster
+1 Ezuri, Renegade Leader
+1 Elvish Promenade
+1 Hardened Scales (SOC)
+1 Return to Nature
+1 Invigorate
+1 Dwynen, Gilt-Leaf Daen
+1 Elvish Visionary
+1 Windswift Slice
+1 Harmonize (TRC)
+1 Freyalise, Llanowar's Fury
+1 Emerald Medallion
+1 Reclamation Sage (FDN)
+1 Llanowar Elves (FDC)
+1 Joraga Warcaller
+1 Circle of Dreams Druid
+1 Arbor Elf (LTC)
+1 Return of the Wildspeaker (ECC)
+1 Fyndhorn Elves
+1 Dwynen's Elite
+1 Allosaurus Shepherd
+1 Regrowth
+1 Elvish Champion
+1 Priest of Titania
+1 Haldir, Lórien Lieutenant
+1 Lys Alana Huntmaster
+1 Nissa, Who Shakes the World
+1 Timberwatch Elf
+1 Wirewood Channeler
+1 Tyvar, the Pummeler
+1 Sylvan Anthem
+1 Imperious Perfect
+1 Canopy Tactician
+1 Wirewood Symbiote
+1 Wrap in Vigor
+1 Elvish Mystic
+1 Wellwisher
+1 Llanowar Tribe
+1 Greater Good (MSC)
+1 Wolverine Riders
+1 Leaf-Crowned Visionary
+1 Quirion Ranger
+1 Sylvan Offering (LTC)
+1 Primal Might
+1 Gift of the Viper
+1 Elvish Harbinger
+1 Beast Whisperer (FDC)
+1 Unnatural Growth
+1 Nature's Claim
+1 Kenrith's Transformation
+1 Wood Elves (HOB)
+1 Dionus, Elvish Archdruid
+1 Elvish Archdruid
+1 Immaculate Magistrate
+1 Lifecrafter's Bestiary
+1 Eladamri, Korvecdal
+1 Preposterous Proportions
+1 Llanowar Visionary (J25)
+1 Seeker of Skybreak (MB2)
+1 Guardian Project (TRC)
+1 Elven Ambush
+1 Beast Within (TRC)
+1 Craterhoof Behemoth
+1 Shamanic Revelation (FDC)
+1 Soul's Majesty
+1 Collective Unconscious
+1 Tranquil Thicket
+1 Wirewood Lodge
+1 Yavimaya, Cradle of Growth (M3C)
+31 Forest (DMU) 274
+
+// Commander
+1 Marwyn, the Nurturer

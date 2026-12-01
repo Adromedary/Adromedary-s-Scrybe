@@ -1,0 +1,87 @@
+// Flavor: Jasmine Boreal is one of the Seven, a druid who believes the wild is strongest when it isn't trying to be clever. She calls the plain, honest beasts of the forest, and they come running.
+// Playstyle: Jasmine rewards creatures with no rules text at all: they cost less, hit harder and draw you cards. Fill the board with big, simple beasts, back them with anthems and a few tricks, and stampede before the table can deal with all of them.
+
+1 Savannah Lions
+1 Elite Vanguard
+1 Isamaru, Hound of Konda
+1 Memnite
+1 Devilthorn Fox
+1 Grizzly Bears
+1 Swordwise Centaur
+1 Cheeky House-Mouse
+1 Watchwolf
+1 Grizzled Leotau
+1 Kalonian Tusker
+1 Alpine Grizzly
+1 Besotted Knight
+1 Centaur Courser
+1 Raptor Companion
+1 Shepherd of the Flock
+1 Jibbirik Omnivore
+1 Leatherback Baloth
+1 Rumbling Baloth
+1 Sundial, Dawn Tyrant
+1 Quakestrider Ceratops
+1 Garruk's Gorehorn
+1 Terrain Elemental
+1 Orazca Frillback
+1 Tuinvale Treefolk
+1 Vorstclaw
+1 Primordial Wurm
+1 Quilled Slagwurm
+1 Ancient Brontodon
+1 Terrian, World Tyrant
+1 Gigantosaurus
+1 Enormous Baloth
+1 Blade of the Sixth Pride
+1 Toski, Bearer of Secrets (BLC)
+1 Beast Whisperer (MKC)
+1 Garruk, Primal Hunter (C19)
+1 Ruxa, Patient Professor
+1 Mirror Entity (OTC)
+1 Garruk's Packleader
+1 Llanowar Elves (FDN)
+1 Avacyn's Pilgrim (SCD)
+1 Knight of the White Orchid
+1 Selesnya Signet
+1 Wild Growth
+1 Migration Path
+1 Glorious Anthem
+1 Gaea's Anthem
+1 Muraganda Petroglyphs
+1 Collective Blessing
+1 Dictate of Heliod
+1 Beastmaster Ascension (TLE)
+1 Virtue of Loyalty
+1 Shamanic Revelation (BLC)
+1 Inspiring Call (TLE)
+1 Return of the Wildspeaker (M3C)
+1 Anthem of Champions
+1 Sandwurm Convergence
+1 Beast Within (SOC)
+1 Savai Sabertooth
+1 Elemental Bond (TLE)
+1 Return to Dust
+1 Ezuri's Predation
+1 Ram Through (CMM)
+1 Flawless Maneuver
+1 Make a Stand
+1 Vitu-Ghazi, the City-Tree
+1 Canopy Vista (TRC)
+1 Temple Garden (TRK)
+1 Gavony Township
+1 Bountiful Promenade (MSC)
+1 Sunpetal Grove (TRC)
+1 Overgrown Farmland
+1 Selesnya Sanctuary
+1 Scattered Groves
+1 Horizon Canopy
+1 Brushland
+1 Fortified Village
+1 Blossoming Sands
+1 Selesnya Guildgate
+12 Forest (GK1) 127
+9 Plains (GK1) 126
+
+// Commander
+1 Jasmine Boreal of the Seven

@@ -1,0 +1,76 @@
+// Flavor: Azami keeps the scrolls of the Minamo academy, and every wizard who studies there owes her a page or two. To her, a room full of mages is just a library that hasn't been read yet.
+// Playstyle: Play cheap wizards, then tap them with Azami to draw a steady stream of cards. With a full grip you can counter, bounce and outthink the table while your spells and fliers slowly take over. Patience is the whole plan.
+
+1 Vedalken Aethermage
+1 Trinket Mage
+1 High Tide
+1 Mischievous Mystic
+1 Naban, Dean of Iteration
+1 Sleight of Hand
+1 Aether Channeler
+1 Dispel
+1 Snapcaster Mage
+1 Wizard's Retort
+1 Talrand, Sky Summoner
+1 Spellstutter Sprite
+1 Spellseeker
+1 Thassa, Deep-Dwelling
+1 Cursecatcher
+1 Stonybrook Banneret
+1 Brainstorm (TRC)
+1 Archmage of Runes
+1 Siren Stormtamer
+1 Voidmage Prodigy
+1 Unwind
+1 Teferi, Mage of Zhalfir
+1 Lórien Revealed
+1 Step Through
+1 Propaganda (FDC)
+1 Archmage of Echoes
+1 Mana Drain
+1 Muddle the Mixture
+1 Twenty-Toed Toad
+1 Extravagant Replication (FDN)
+1 Wizard Class
+1 Mystic Remora
+1 Sower of Temptation
+1 Arcanis the Omnipotent
+1 Pollywog Prodigy
+1 Sigil Tracer
+1 Archmage Emeritus (SOC)
+1 Enter the Infinite
+1 Pongify (TRC)
+1 Sapphire Medallion
+1 Aetherize (FDC)
+1 Teferi's Ageless Insight
+1 Saw It Coming
+1 Harbinger of the Seas
+1 Glen Elendra Archmage (WOC)
+1 One with the Multiverse
+1 Faerie Seer
+1 Triskaidekaphile
+1 Overwhelmed Apprentice
+1 Baral, Chief of Compliance
+1 Swan Song
+1 Naru Meha, Master Wizard
+1 Rapid Hybridization (SOC)
+1 Foil
+1 Counterspell (FDC)
+1 Patron Wizard
+1 Misdirection
+1 Gadwick, the Wizened
+1 Cyclone Summoner
+1 High Fae Trickster
+1 Galecaster Colossus
+1 Venser, Shaper Savant (J25)
+1 Omniscience
+1 Archaeomancer
+1 Mystic Sanctuary
+1 Riptide Laboratory
+1 Tribute Mage
+1 Tishana's Tidebinder (LCI) 335
+1 Nykthos, Shrine to Nyx
+31 Island (DMU) 265
+
+// Commander
+1 Azami, Lady of Scrolls

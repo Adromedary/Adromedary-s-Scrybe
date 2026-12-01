@@ -1,0 +1,720 @@
+1 Opt
+1 Arclight Phoenix
+1 Rakdos Charm
+1 Shattered Sanctum
+1 Shock
+1 Elspeth Conquers Death
+1 Thraben Inspector
+1 Fateful Absence
+1 Angel of Sanctions
+1 Archon of Emeria
+1 Seal Away
+1 Spirited Companion
+1 Brazen Borrower
+1 Sleep
+1 Zulaport Cutthroat
+1 Duress
+1 Wild Slash
+1 Aetherize
+1 Steel Leaf Champion
+1 Grim Flayer
+1 Dauntless Bodyguard
+1 Borrowed Time
+1 Elspeth, Sun's Champion
+1 Vanquish the Horde
+1 Baneslayer Angel
+1 Sai, Master Thopterist
+1 Basri Ket
+1 Valorous Stance
+1 Usher of the Fallen
+1 Settle the Wreckage
+1 Archangel of Tithes
+1 Lion Sash
+1 Go for the Throat
+1 Negate
+1 Phoenix of Ash
+1 Lightning Strike
+1 Pteramander
+1 Crux of Fate
+1 Inti, Seneschal of the Sun
+1 Sigarda, Champion of Light
+1 Bolas's Citadel
+1 Heliod, Sun-Crowned
+1 Cathar Commando
+1 Loran of the Third Path
+1 Sunfall
+1 Seasoned Hallowblade
+1 Painful Truths
+1 Consider
+1 Furnace Punisher
+1 Legion Warboss
+1 Chasm Skulker
+1 Haughty Djinn
+1 Old-Growth Troll
+1 Abrupt Decay
+1 Shivan Dragon
+1 Atarka's Command
+1 Flow of Knowledge
+1 Benalish Marshal
+1 Doomskar
+1 Adeline, Resplendent Cathar
+1 Leonin Warleader
+1 Alseid of Life's Bounty
+1 Elspeth, Undaunted Hero
+1 Linden, the Steadfast Queen
+1 Charming Prince
+1 The Wandering Emperor
+1 Clarion Spirit
+1 Bloodghast
+1 Syncopate
+1 Viashino Pyromancer
+1 Chandra, Dressed to Kill
+1 Chart a Course
+1 Memory Deluge
+1 Fiery Cannonade
+1 Kaya the Inexorable
+1 Experimental Frenzy
+1 Skyclave Apparition
+1 Moonshaker Cavalry
+1 Resplendent Angel
+1 Myrel, Shield of Argive
+1 Skrelv, Defector Mite
+1 Lyra Dawnbringer
+1 The Eternal Wanderer
+1 Spectral Sailor
+1 Hero's Downfall
+1 The Reality Chip
+1 Make Disappear
+1 Cut Down
+1 The Great Henge
+1 Sinister Sabotage
+1 Fauna Shaman
+1 Golgari Charm
+1 Thought Erasure
+1 Heliod's Intervention
+1 Inspiring Overseer
+1 Serra Angel
+1 Thalia's Lieutenant
+1 Ajani's Pridemate
+1 Shalai, Voice of Plenty
+1 Brineborn Cutthroat
+1 Kasmina, Enigmatic Mentor
+1 Disdainful Stroke
+1 Trumpeting Carnosaur
+1 Thassa, Deep-Dwelling
+1 Gadwick, the Wizened
+1 Murderous Rider
+1 Hypnotic Sprite
+1 Sram, Senior Edificer
+1 Elite Spellbinder
+1 Gideon of the Trials
+1 Archangel of Thune
+1 Get Lost
+1 Sungold Sentinel
+1 Demon of Catastrophes
+1 Fading Hope
+1 Spell Pierce
+1 Conclave Tribunal
+1 Destroy Evil
+1 Ajani, Adversary of Tyrants
+1 Valkyrie Harbinger
+1 Recruitment Officer
+1 Selfless Savior
+1 Fae of Wishes
+1 Sheoldred's Edict
+1 Thryx, the Sudden Storm
+1 Tishana's Tidebinder
+1 Tenacious Underdog
+1 Dragonlord Ojutai
+1 Imprisoned in the Moon
+1 Augur of Autumn
+1 Frilled Mystic
+1 Plaguecrafter
+1 Toski, Bearer of Secrets
+1 Saw It Coming
+1 Assassin's Trophy
+1 Silvergill Adept
+1 Young Pyromancer
+1 Emmara, Soul of the Accord
+1 Restless Anchorage
+1 Sanctuary Warden
+1 Hinterland Sanctifier
+1 Brimaz, King of Oreskos
+1 Guardian of New Benalia
+1 Gideon Blackblade
+1 Gideon, Ally of Zendikar
+1 Maul of the Skyclaves
+1 Behold the Multiverse
+1 Murmuring Mystic
+1 Mirror Image
+1 Dig Through Time
+1 Kitesail Freebooter
+1 Razaketh, the Foulblooded
+1 Dreadbore
+1 Intrepid Adversary
+1 Mondrak, Glory Dominus
+1 Ossification
+1 Raise the Alarm
+1 Archon of Sun's Grace
+1 Fortune, Loyal Steed
+1 Faerie Mastermind
+1 Malcolm, Alluring Scoundrel
+1 Into the Roil
+1 Paradise Druid
+1 Essence Scatter
+1 Enduring Curiosity
+1 Scute Swarm
+1 Frantic Inventory
+1 Drakuseth, Maw of Flames
+1 Hopeful Initiate
+1 Tithe Taker
+1 Lay Down Arms
+1 Luminarch Aspirant
+1 Healer's Hawk
+1 Mu Yanling, Sky Dancer
+1 Jace, the Perfected Mind
+1 Kalitas, Traitor of Ghet
+1 Gifted Aetherborn
+1 Moonlit Meditation
+1 Callous Bloodmage
+1 Depopulate
+1 Luminous Broodmoth
+1 Enduring Innocence
+1 Monastery Mentor
+1 Sephara, Sky's Blade
+1 Dissolve
+1 Clever Impersonator
+1 Ob Nixilis Reignited
+1 Divest
+1 Teferi, Temporal Pilgrim
+1 Spectral Adversary
+1 Integrity / Intervention
+1 Vein Ripper
+1 Questing Druid
+1 Ugin, the Spirit Dragon
+1 Chandra, Torch of Defiance
+1 Notion Thief
+1 Cavern of Souls
+1 Ob Nixilis, the Adversary
+1 Drowned Catacomb
+1 The Eldest Reborn
+1 The Scarab God
+1 Narset, Parter of Veils
+1 Esika's Chariot
+1 Steel Overseer
+1 Kessig Flamebreather
+1 Showdown of the Skalds
+1 Heartfire Hero
+1 Carnival / Carnage
+1 Weatherlight
+1 Fireblade Charger
+1 Drown in the Loch
+1 Soul-Guide Lantern
+1 Archfiend of the Dross
+1 Nissa, Voice of Zendikar
+1 Simic Charm
+1 Crater's Claws
+1 Elder Gargaroth
+1 Boros Charm
+1 Fiery Impulse
+1 Rakdos Joins Up
+1 Agatha's Soul Cauldron
+1 Druid of the Cowl
+1 Thalia, Guardian of Thraben
+1 Farewell
+1 Serra Paragon
+1 Giant Killer
+1 Day of Judgment
+1 Doom Whisperer
+1 Torrential Gearhulk
+1 Scourge of Valkas
+1 Slickshot Show-Off
+1 Jace, Architect of Thought
+1 Shipwreck Dowser
+1 Up the Beanstalk
+1 Agent of Treachery
+1 Tormenting Voice
+1 Dromoka's Command
+1 Heartless Act
+1 Wildborn Preserver
+1 Wear / Tear
+1 Mire Triton
+1 Saryth, the Viper's Fang
+1 Mox Amber
+1 Gonti, Lord of Luxury
+1 Reckoner Bankbuster
+1 Swan Song
+1 Vivien Reid
+1 Watery Grave
+1 Emberheart Challenger
+1 Heart of Kiran
+1 Burst Lightning
+1 Domri Rade
+1 Rankle, Master of Pranks
+1 Thief of Sanity
+1 Cultivator's Caravan
+1 Lord Skitter, Sewer King
+1 Smuggler's Copter
+1 Callous Sell-Sword
+1 Demanding Dragon
+1 Jarad, Golgari Lich Lord
+1 Valgavoth, Terror Eater
+1 Hostage Taker
+1 Castle Ardenvale
+1 Etali, Primal Storm
+1 Prime Speaker Zegana
+1 Gilded Goose
+1 Mortify
+1 Selfless Spirit
+1 Banisher Priest
+1 Wavebreak Hippocamp
+1 Infernal Grasp
+1 Glorybringer
+1 Asylum Visitor
+1 Ledger Shredder
+1 Purphoros, God of the Forge
+1 Courser of Kruphix
+1 Cruel Celebrant
+1 Woe Strider
+1 Elvish Warmaster
+1 Squee, Dubious Monarch
+1 Selesnya Charm
+1 Commence the Endgame
+1 Feather, the Redeemed
+1 Jace, Wielder of Mysteries
+1 Robber of the Rich
+1 Binding the Old Gods
+1 Dread Wanderer
+1 Trostani Discordant
+1 Archmage of Runes
+1 Surrak and Goreclaw
+1 Thieving Skydiver
+1 Rhonas the Indomitable
+1 Stormcarved Coast
+1 Primal Might
+1 Rhythm of the Wild
+1 Dread Shade
+1 Spell Queller
+1 Restless Reef
+1 Ral, Crackling Wit
+1 Simian Simulacrum
+1 Ramunap Ruins
+1 Thrashing Brontodon
+1 Dimir Charm
+1 Ornithopter
+1 Cavalier of Thorns
+1 Ojutai's Command
+1 Steel Seraph
+1 Temple Garden
+1 Deserted Beach
+1 Priest of Forgotten Gods
+1 Goldspan Dragon
+1 Vengeful Bloodwitch
+1 Lier, Disciple of the Drowned
+1 Vraska's Contempt
+1 Anger of the Gods
+1 Xenagos, God of Revels
+1 Mayhem Devil
+1 Bristling Hydra
+1 Quandrix Command
+1 Goblin Rabblemaster
+1 Sublime Epiphany
+1 Sarkhan, Fireblood
+1 Thousand-Year Storm
+1 Phyrexian Revoker
+1 Kardur, Doomscourge
+1 Tempest Djinn
+1 Voracious Hydra
+1 Restless Cottage
+1 Utvara Hellkite
+1 Incubation / Incongruity
+1 Siege-Gang Commander
+1 Sacred Foundry
+1 Lovestruck Beast
+1 Kroxa, Titan of Death's Hunger
+1 Hinterland Harbor
+1 Archdruid's Charm
+1 Blood Crypt
+1 Golos, Tireless Pilgrim
+1 Play with Fire
+1 Explosive Vegetation
+1 Embereth Shieldbreaker
+1 Warleader's Call
+1 Matter Reshaper
+1 Teferi, Hero of Dominaria
+1 Bounding Krasis
+1 Tormod's Crypt
+1 Rekindling Phoenix
+1 Cauldron Familiar
+1 Kalonian Hydra
+1 Dryad of the Ilysian Grove
+1 Blast Zone
+1 Embercleave
+1 Ral's Outburst
+1 Llanowar Visionary
+1 Karn, the Great Creator
+1 Bristly Bill, Spine Sower
+1 Liliana, Death's Majesty
+1 Absorb
+1 Fabled Passage
+1 Thunderbreak Regent
+1 Pithing Needle
+1 Banefire
+1 Tyvar, Jubilant Brawler
+1 Abrade
+1 Thought-Knot Seer
+1 Pia Nalaar
+1 Sphinx's Revelation
+1 Portal to Phyrexia
+1 Liliana, the Last Hope
+1 Enter the Unknown
+1 Boros Reckoner
+1 Brotherhood's End
+1 Niv-Mizzet, Parun
+1 The Celestus
+1 Sorin, Vengeful Bloodlord
+1 Restless Spire
+1 Overgrown Tomb
+1 Castle Locthwain
+1 Dragonlord Kolaghan
+1 Skyclave Relic
+1 Restless Prairie
+1 Sea Gate Stormcaller
+1 Gix's Command
+1 Kaito Shizuki
+1 Phyrexian Arena
+1 Keen-Eyed Curator
+1 Takenuma, Abandoned Mire
+1 Bonecrusher Giant
+1 Azorius Charm
+1 Unsummon
+1 Strangle
+1 Xenagos, the Reveler
+1 Censor
+1 Soul-Scar Mage
+1 Castle Garenbrig
+1 Dark Confidant
+1 Ajani, Mentor of Heroes
+1 Three Steps Ahead
+1 Kodama of the West Tree
+1 Proft's Eidetic Memory
+1 Snakeskin Veil
+1 Boseiju, Who Endures
+1 Electrostatic Field
+1 Restless Fortress
+1 Craterhoof Behemoth
+1 Rakdos, Lord of Riots
+1 Reclamation Sage
+1 Sulfur Falls
+1 Rampaging Ferocidon
+1 Dragonlord Silumgar
+1 Ghirapur Orrery
+1 Saheeli, Sublime Artificer
+1 Goblin Electromancer
+1 Massacre Girl
+1 Rishkar, Peema Renegade
+1 Scorching Dragonfire
+1 Withering Torment
+1 Reflector Mage
+1 Restless Bivouac
+1 Massacre Wurm
+1 Plummet
+1 Ugin, the Ineffable
+1 Cloudkin Seer
+1 Ash Zealot
+1 Solemn Simulacrum
+1 Morbid Opportunist
+1 Uro, Titan of Nature's Wrath
+1 Knight of the Ebon Legion
+1 Izzet Charm
+1 Liliana, Dreadhorde General
+1 Cankerbloom
+1 Scrapheap Scrounger
+1 Deadly Dispute
+1 Iroas, God of Victory
+1 Mystic Sanctuary
+1 Thrill of Possibility
+1 Gruul Charm
+1 Evolved Sleeper
+1 Grow from the Ashes
+1 Sarulf, Realm Eater
+1 Mishra's Foundry
+1 Scavenging Ooze
+1 Ghoulcaller's Harvest
+1 Otawara, Soaring City
+1 Terror of the Peaks
+1 Pelt Collector
+1 Fireblade Artist
+1 Rampaging Baloths
+1 Aurelia, Exemplar of Justice
+1 Spawn of Mayhem
+1 Lavinia, Azorius Renegade
+1 Hullbreaker Horror
+1 Tolsimir, Friend to Wolves
+1 Bloodsoaked Champion
+1 Return to Nature
+1 Elusive Krasis
+1 Aetherspouts
+1 City on Fire
+1 Tamiyo's Safekeeping
+1 Breeding Pool
+1 Fervent Champion
+1 Unlicensed Hearse
+1 Monastery Swiftspear
+1 Voice of Resurgence
+1 Vampire Nighthawk
+1 Expressive Iteration
+1 Hangarback Walker
+1 Rune-Scarred Demon
+1 Aethersphere Harvester
+1 Fling
+1 Sorin, Solemn Visitor
+1 Bake into a Pie
+1 Teferi, Time Raveler
+1 Steam Vents
+1 Hazoret the Fervent
+1 Hydra Broodmaster
+1 Ghalta, Stampede Tyrant
+1 Ruric Thar, the Unbowed
+1 Evolving Wilds
+1 Dragonlord Atarka
+1 Sunpetal Grove
+1 Ashiok, Nightmare Muse
+1 Merfolk Trickster
+1 Fanatical Firebrand
+1 Klothys, God of Destiny
+1 Bloodchief's Thirst
+1 Burnished Hart
+1 Extinction Event
+1 Collected Company
+1 Haywire Mite
+1 Shark Typhoon
+1 Imodane's Recruiter
+1 Walking Ballista
+1 Erebos, God of the Dead
+1 Aurelia, the Warleader
+1 Languish
+1 Silumgar's Command
+1 Thoughtseize
+1 Nylea, Keen-Eyed
+1 Swiftblade Vindicator
+1 Village Rites
+1 Glowspore Shaman
+1 Bloodthirsty Adversary
+1 Judith, the Scourge Diva
+1 Sundown Pass
+1 Sentinel of the Nameless City
+1 Tithe Drinker
+1 Chandra, Hope's Beacon
+1 Dovin's Veto
+1 Fires of Invention
+1 Hulking Raptor
+1 Liesa, Forgotten Archangel
+1 Lotus Cobra
+1 Scrapwork Mutt
+1 Rootbound Crag
+1 Third Path Iconoclast
+1 Fblthp, the Lost
+1 Sunspine Lynx
+1 Despark
+1 Dusk Legion Zealot
+1 Workshop Warchief
+1 Shadow Prophecy
+1 Time Wipe
+1 Gingerbrute
+1 Omen of the Sea
+1 Llanowar Elves
+1 Fountain of Renewal
+1 Magma Jet
+1 Koma, Cosmos Serpent
+1 Fell Stinger
+1 Bloodtithe Harvester
+1 Sign in Blood
+1 Dream Trawler
+1 Phyrexian Obliterator
+1 Tatyova, Benthic Druid
+1 Ox of Agonas
+1 March of the Multitudes
+1 Invoke Despair
+1 Destiny Spinner
+1 Knight of Autumn
+1 Dragonskull Summit
+1 Tireless Tracker
+1 Supreme Verdict
+1 Ashiok, Dream Render
+1 Lithoform Engine
+1 Dragonlord Dromoka
+1 Restless Ridgeline
+1 Ayara, First of Locthwain
+1 Overlord of the Floodpits
+1 Carnage Tyrant
+1 Hydroid Krasis
+1 Reality Shift
+1 Goblin Chainwhirler
+1 Orzhov Charm
+1 Oathsworn Vampire
+1 Halana and Alena, Partners
+1 Frost Breath
+1 Wrenn and Seven
+1 Jace, Cunning Castaway
+1 Polukranos, World Eater
+1 Bomat Courier
+1 Manifold Mouse
+1 Conclave Mentor
+1 Woodland Cemetery
+1 Beast Whisperer
+1 Raff Capashen, Ship's Mage
+1 Eiganjo, Seat of the Empire
+1 Dreadhorde Butcher
+1 Thran Spider
+1 Screaming Nemesis
+1 Ral, Izzet Viceroy
+1 Palladium Myr
+1 Glissa Sunslayer
+1 Incubation Druid
+1 Heroic Reinforcements
+1 Godless Shrine
+1 Deathcap Glade
+1 Hired Claw
+1 Kolaghan's Command
+1 Stormwing Entity
+1 Sylvan Caryatid
+1 Kaya, Orzhov Usurper
+1 Nissa, Who Shakes the World
+1 Vraska, Golgari Queen
+1 Stoke the Flames
+1 Obzedat, Ghost Council
+1 Sheoldred, the Apocalypse
+1 Gruul Spellbreaker
+1 Spark Double
+1 Bushwhack
+1 Haunted Ridge
+1 Questing Beast
+1 Ashen Rider
+1 Discontinuity
+1 Temur Sabertooth
+1 Sorcerous Spyglass
+1 Rabid Bite
+1 Kiora, Master of the Depths
+1 Earthshaker Khenra
+1 Nahiri, the Harbinger
+1 Sorin the Mirthless
+1 Big Score
+1 Gilded Lotus
+1 Isolated Chapel
+1 Teysa Karlov
+1 Sokenzan, Crucible of Defiance
+1 Vizier of Many Faces
+1 Bonehoard Dracosaur
+1 Liliana of the Veil
+1 Ram Through
+1 Prime Speaker Vannifar
+1 Light Up the Stage
+1 Tajic, Legion's Edge
+1 Read the Bones
+1 Anguished Unmaking
+1 Gix, Yawgmoth Praetor
+1 Ouroboroid
+1 Bounce Off
+1 Heroic Intervention
+1 High Fae Trickster
+1 Ajani, Sleeper Agent
+1 Skyclave Shade
+1 Kaito, Bane of Nightmares
+1 Shipwreck Marsh
+1 Crawling Barrens
+1 Jadelight Ranger
+1 Shadowspear
+1 Disturbed Slumber
+1 Skysovereign, Consul Flagship
+1 Faceless Haven
+1 Consuming Aberration
+1 Scrap Trawler
+1 Ertai Resurrected
+1 Cogwork Assembler
+1 Prismari Command
+1 Sweltering Suns
+1 Burning-Tree Emissary
+1 Valakut Exploration
+1 Nissa, Steward of Elements
+1 Cavalier of Night
+1 Polukranos, Unchained
+1 Ravenous Chupacabra
+1 Detention Sphere
+1 Siren Stormtamer
+1 Railway Brawler
+1 Find / Finality
+1 Fatal Push
+1 Lurrus of the Dream-Den
+1 Castle Embereth
+1 Lightning Axe
+1 Sprite Dragon
+1 Rockfall Vale
+1 Prey Upon
+1 Advent of the Wurm
+1 Sword of Forge and Frontier
+1 Torens, Fist of the Angels
+1 Restless Vinestalk
+1 Fleecemane Lion
+1 Overgrown Farmland
+1 Tezzeret, Master of the Bridge
+1 Traxos, Scourge of Kroog
+1 Plumb the Forbidden
+1 Goreclaw, Terror of Qal Sisma
+1 Castle Vantress
+1 Koth, Fire of Resistance
+1 Aetherflux Reservoir
+1 Torbran, Thane of Red Fell
+1 Elenda, the Dusk Rose
+1 Bitter Triumph
+1 Molten Collapse
+1 Hedron Archive
+1 Draconic Intervention
+1 Blossoming Defense
+1 Patchwork Automaton
+1 Vivien, Arkbow Ranger
+1 Cindervines
+1 Kogla, the Titan Ape
+1 Deflecting Palm
+1 Noxious Gearhulk
+1 Crackling Drake
+1 Karn, Scion of Urza
+1 Lifecrafter's Bestiary
+1 Ranger's Guile
+1 Liberator, Urza's Battlethopter
+1 Restless Vents
+1 Feed the Swarm
+1 Saheeli Rai
+1 Thassa, God of the Sea
+1 Cultivate
+1 Clifftop Retreat
+1 Magda, Brazen Outlaw
+1 Lightning Helix
+1 Cathartic Reunion
+1 Radha, Heart of Keld
+1 Hallowed Fountain
+1 Professional Face-Breaker
+1 Enigma Drake
+1 Glacial Fortress
+1 Murder
+1 Wolfwillow Haven
+1 Stonecoil Serpent
+1 Elvish Mystic
+1 Kiora, Behemoth Beckoner
+1 Dreadhorde Invasion
+1 Domri, Anarch of Bolas
+1 Stomping Ground
+1 Raging Regisaur
+1 Dreamroot Cascade
+1 Improbable Alliance
+1 Foundry Inspector
+1 Mutavault
+1 Cityscape Leveler
+1 Garruk's Packleader
+1 Growth Spiral
+1 Meteor Golem
+1 Vraska, Relic Seeker
+1 Leafkin Druid
+1 Deathrite Shaman
+1 Mazemind Tome
+1 Metallic Mimic

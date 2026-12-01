@@ -1,0 +1,96 @@
+// Flavor: Atraxa is the angel Phyrexia built to unify. She holds a piece of every compleated mind in one body, and wherever she lands, the oil follows and the old world starts to change.
+// Playstyle: Atraxa digs ten cards deep and keeps one of each card type, so the deck spreads itself across creatures, artifacts, enchantments, planeswalkers and spells. Proliferate grows loyalty, oil and +1/+1 counters every turn, while the Praetors take over the late game. Bounce or rebuild Atraxa to dig again.
+
+1 Tamiyo, Compleated Sage
+1 Ajani, Sleeper Agent
+1 Nissa, Ascended Animist
+1 Jace, the Perfected Mind
+1 Wrenn and Realmbreaker
+1 Tyvar, Jubilant Brawler
+1 Skrelv, Defector Mite
+1 Thrummingbird
+1 Blightbelly Rat
+1 Evolution Sage
+1 Myr Convert
+1 Armored Scrapgorger
+1 Kami of Whispered Hopes
+1 Bloated Contaminator
+1 Flux Channeler
+1 Grateful Apparition
+1 Ixhel, Scion of Atraxa
+1 Elesh Norn, Grand Cenobite
+1 Tekuthal, Inquiry Dominus
+1 Vishgraz, the Doomhive
+1 Ezuri, Stalker of Spheres
+1 Ertai Resurrected
+1 Glissa Sunslayer
+1 Phyrexian Metamorph
+1 Contaminant Grafter
+1 Chrome Host Seedshark
+1 Mondrak, Glory Dominus
+1 Tainted Observer
+1 Contagion Clasp
+1 Contagion Engine
+1 Ichormoon Gauntlet
+1 Staff of Compleation
+1 Glistening Sphere
+1 Vat of Rebirth
+1 Cultivator's Caravan
+1 Phyrexian Reclamation
+1 Phyrexian Scriptures
+1 Encroaching Mycosynth
+1 Skrelv's Hive
+1 Experimental Augury
+1 Grim Affliction
+1 Anoint with Affliction
+1 Ripples of Potential
+1 Crib Swap (M3C)
+1 Vraska, Betrayal's Sting
+1 Tezzeret's Gambit
+1 Expand the Sphere
+1 Drown in Ichor
+1 Atraxa's Fall
+1 Nature's Lore (FIC)
+1 Thirsting Roots
+1 Unnatural Restoration
+1 Birds of Paradise (RVR)
+1 Breath of Life
+1 Phyrexian Rebirth
+1 Sheoldred, Whispering One
+1 Farseek (EOC)
+1 Inexorable Tide
+1 Archangel Elspeth
+1 Mindsplice Apparatus
+1 Vorinclex, Monstrous Raider
+1 Filigree Vector
+1 Birthing Pod
+1 Mirrex
+1 The Seedcore
+1 Karn's Bastion
+1 Sea of Clouds (BBD)
+1 Tainted Wood (BLC)
+1 Hallowed Fountain (RNA)
+1 Tainted Isle
+1 Viridescent Bog
+1 Overflowing Basin
+1 Willowrush Verge
+1 Sodden Verdure
+1 Waterlogged Grove
+1 Tangled Islet
+1 Breeding Pool (RNA)
+1 Overgrown Tomb (CLU) 278
+1 Godless Shrine (GTC)
+1 Temple Garden (RTR)
+1 Watery Grave (GRN)
+1 Woodland Chasm
+1 Quandrix Campus
+1 Creeping Tar Pit
+1 Restless Reef
+1 Dryad Arbor
+5 Forest (ONE) 276
+4 Island (ONE) 273
+3 Swamp (ONE) 274
+2 Plains (ONE) 272
+
+// Commander
+1 Atraxa, Grand Unifier

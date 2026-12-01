@@ -1,0 +1,90 @@
+// Flavor: Margot is one of Ravnica's best detectives, and she never drops a case once she's on it. Give her a clue and the right gear, and she'll chase a suspect across the whole city.
+// Playstyle: Equip and enchant a few evasive creatures, gather clues and draw cards as you go, and keep attacking where the table can't block. Counters and clean removal stop anyone from closing the case on you first.
+
+1 Alquist Proft, Master Sleuth
+1 Ezrim, Agency Chief
+1 Private Eye
+1 Wojek Investigator
+1 Novice Inspector
+1 Thraben Inspector
+1 Oblivion Ring (MM2)
+1 Forensic Gadgeteer
+1 Forensic Researcher
+1 Colossus Hammer
+1 Erdwal Illuminator
+1 Bygone Bishop
+1 Puresteel Paladin (CMM)
+1 Academy Manufactor
+1 Delney, Streetwise Lookout
+1 Benevolent Bodyguard
+1 Mantle of the Ancients
+1 Bastion Protector
+1 An Offer You Can't Refuse
+1 Sram, Senior Edificer (NEC)
+1 Medomai the Ageless
+1 Alseid of Life's Bounty
+1 Sigarda's Aid (EMN)
+1 Combat Research
+1 Danitha Capashen, Paragon
+1 Champion's Helm (CMM)
+1 Curious Obsession
+1 Absorb
+1 Detective of the Month
+1 Curiosity
+1 Ophidian Eye
+1 Mask of Memory
+1 Bident of Thassa
+1 Reconnaissance Mission
+1 Sigil of Sleep
+1 Inquisitor's Flail
+1 Cryptic Coat
+1 Mithril Coat
+1 Explorer's Scope
+1 Thran Power Suit
+1 Ethereal Armor
+1 Case of the Pilfered Proof
+1 Sword of the Animist
+1 Search the Premises
+1 Hard Evidence
+1 Thorough Investigation
+1 Magnifying Glass
+1 Azorius Locket
+1 Fateful Absence
+1 Declaration in Stone
+1 Unexpectedly Absent
+1 Seal Away
+1 Detention Sphere
+1 No More Lies
+1 Didn't Say Please
+1 Confirm Suspicions
+1 Dovin's Veto (TSR)
+1 Open the Armory
+1 No Witnesses
+1 Dive Down
+1 Slip Out the Back
+1 Sheltering Light
+1 Feat of Resistance
+1 All That Glitters
+1 Staggering Insight
+1 Meticulous Archive
+1 Hallowed Fountain (TRK)
+1 Glacial Fortress (TRC)
+1 Prairie Stream (TRC)
+1 Port Town (TRC)
+1 Adarkar Wastes (EOC)
+1 Irrigated Farmland
+1 Sejiri Refuge
+1 Azorius Chancery
+1 Deserted Beach
+1 Restless Anchorage
+1 Celestial Colonnade
+1 Castle Ardenvale (BLC)
+1 Castle Vantress
+1 Mystic Gate
+1 Floodfarm Verge (DSK) 330
+1 Sea of Clouds (TRC)
+9 Plains (GK2) 26
+9 Island (GK2) 27
+
+// Commander
+1 Margot, On the Case
